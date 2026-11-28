@@ -52,6 +52,7 @@ const personJsonLd = {
       url: "https://www.udec.cl",
     },
   ],
+  award: ["100 Jóvenes Líderes 2026 (100 Young Leaders, Chile), Revista Sábado – El Mercurio and Universidad Adolfo Ibáñez"],
   knowsAbout: [
     "Generative Artificial Intelligence",
     "AI and the Future of Work",

@@ -89,6 +89,14 @@ const t = {
       "A good part of the work is not code but conversation: sitting down with executive teams at Chilean companies and public institutions to work out what generative AI can actually do for them, what it cannot, and what it would cost to find out. These sessions run through the Faculty of Engineering and the CDIA.",
     industryAside: "the useful question is never whether it works, but where it pays",
 
+    recogLabel: "recognition · 2026",
+    recogA: "100 Young Leaders",
+    recogB: "Chile 2026",
+    recogText:
+      "Named one of Chile's 100 Young Leaders of 2026 by Revista Sábado (El Mercurio) and Universidad Adolfo Ibáñez, for my work in artificial intelligence and in trying to understand its impact: how AI is reshaping the labour market and feeding anti-AI populist movements, and, before that, a measure of which proposals polarise an electorate, published in Nature Human Behaviour.",
+    recogSource: "Revista Sábado, El Mercurio · 28 November 2026",
+    recogShots: ["The cover of the special issue", "The profile: “Deciphering AI”", "The full page, Líderes 2026"],
+
     galleryLabel: "archive",
     galleryA: "Some of it",
     galleryB: "in photographs",
@@ -204,6 +212,14 @@ const t = {
     industryIntro:
       "Buena parte del trabajo no es código sino conversación: sentarse con equipos ejecutivos de empresas chilenas e instituciones públicas a definir qué puede hacer realmente la IA generativa por ellos, qué no, y cuánto costaría averiguarlo. Estas sesiones se canalizan por la Facultad de Ingeniería y el CDIA.",
     industryAside: "la pregunta útil nunca es si funciona, sino dónde paga",
+
+    recogLabel: "reconocimiento · 2026",
+    recogA: "100 Jóvenes Líderes",
+    recogB: "Chile 2026",
+    recogText:
+      "Elegido entre los 100 Jóvenes Líderes de Chile 2026 por Revista Sábado (El Mercurio) y la Universidad Adolfo Ibáñez, por mi trabajo en inteligencia artificial y por intentar entender su impacto: cómo la IA está reconfigurando el mercado laboral y alimentando movimientos populistas anti-IA, y, antes, una métrica para detectar las propuestas que polarizan a un electorado, publicada en Nature Human Behaviour.",
+    recogSource: "Revista Sábado, El Mercurio · 28 de noviembre de 2026",
+    recogShots: ["La portada del especial", "El perfil: “Descifrando la IA”", "La página completa, Líderes 2026"],
 
     galleryLabel: "archivo",
     galleryA: "Algo de esto",
@@ -490,6 +506,7 @@ const trajectory = {
         {year: "2025", title: "Generative AI · MEPOP", text: "Designs and launches the Generative Artificial Intelligence course, joins the Millennium Nucleus MEPOP and receives a teaching distinction from the Faculty.", fill: ""},
         {year: "2026", title: "Deputy Director, CDIA", text: "Becomes deputy director of the Center for Data and Artificial Intelligence at the Faculty of Engineering.", fill: "mist"},
         {year: "2026", title: "PuroChile", text: "A protocol for AI agents to reconcile every figure with its official source, tested on Chile's public data.", fill: ""},
+        {year: "2026", title: "100 Young Leaders, Chile", text: "Named among Chile's 100 Young Leaders of 2026 by Revista Sábado and Universidad Adolfo Ibáñez, for his work in AI and on understanding its impact.", fill: "mist"},
         {year: "2026", title: "A public voice", text: "Seventeen columns in El Mostrador on AI, work, education and democracy — research argued where it matters.", fill: "block"},
       ],
     },
@@ -522,6 +539,7 @@ const trajectory = {
         {year: "2025", title: "IA Generativa · MEPOP", text: "Diseña y lanza el curso de Inteligencia Artificial Generativa, se suma al Núcleo Milenio MEPOP y recibe una distinción docente de la Facultad.", fill: ""},
         {year: "2026", title: "Subdirector CDIA", text: "Asume como subdirector del Centro de Datos e Inteligencia Artificial de la Facultad de Ingeniería.", fill: "mist"},
         {year: "2026", title: "PuroChile", text: "Un protocolo para que agentes de IA concilien cada cifra con su fuente oficial, probado sobre los datos públicos de Chile.", fill: ""},
+        {year: "2026", title: "100 Jóvenes Líderes, Chile", text: "Elegido entre los 100 Jóvenes Líderes de Chile 2026 por Revista Sábado y la Universidad Adolfo Ibáñez, por su trabajo en IA y por entender su impacto.", fill: "mist"},
         {year: "2026", title: "Voz pública", text: "Diecisiete columnas en El Mostrador sobre IA, trabajo, educación y democracia — la investigación discutida donde importa.", fill: "block"},
       ],
     },
@@ -561,6 +579,13 @@ const teaching = {
     {idx: "03", title: "Análisis Estadístico Multivariado", when: "Otoño 2025, 2026", text: "Regresión, PCA y clustering, aplicados de principio a fin sobre datos reales de ingeniería industrial y no sobre conjuntos limpios de manual.", topics: ["regresión", "PCA", "clustering", "inferencia"]},
   ],
 };
+
+// Revista Sábado (El Mercurio), 28 Nov 2026: cover, his profile, the full page.
+const RECOG_SHOTS = [
+  "/recognition/sabado-100-jovenes-lideres-2026-portada.jpg",
+  "/recognition/sabado-100-jovenes-lideres-2026-perfil.jpg",
+  "/recognition/sabado-100-jovenes-lideres-2026-pagina.jpg",
+];
 
 function Head2({label, a, b, center = true, light = false}) {
   return (
@@ -643,6 +668,7 @@ function IndexPage() {
             <div className="hero__figlinks">
               <a href="#lines" className="hero__figlink">{language === "es" ? "Investigación" : "Research"}</a>
               <a href="#method" className="hero__figlink">AI-first</a>
+              <a href="#recognition" className="hero__figlink">{language === "es" ? "Líderes 2026" : "Leaders 2026"}</a>
               <a href="#work" className="hero__figlink">{language === "es" ? "Proyectos" : "Work"}</a>
               <a href="#writing" className="hero__figlink">{language === "es" ? "Columnas" : "Writing"}</a>
               <a href="#archive" className="hero__figlink">{language === "es" ? "Archivo" : "Archive"}</a>
@@ -672,6 +698,30 @@ function IndexPage() {
             </p>
             <div className="tagrow" style={{justifyContent: "center"}}>
               {[...c.ghostLeft, ...c.ghostRight].map((w) => <span key={w}>{w}</span>)}
+            </div>
+          </div>
+        </section>
+
+        {/* ── Recognition: 100 Young Leaders 2026 ─────────────────────────── */}
+        <section id="recognition" className="section" style={{scrollMarginTop: "5rem"}}>
+          <div className="wrap">
+            <div className="recog reveal">
+              <div className="recog__text">
+                <span className="slash">{c.recogLabel}</span>
+                <h2 className="t-head" style={{marginTop: "1.1rem"}}>
+                  {c.recogA}
+                  <span className="t-head__b">{c.recogB}</span>
+                </h2>
+                <p className="t-body">{c.recogText}</p>
+                <div className="recog__source">{c.recogSource}</div>
+              </div>
+              <div className="recog__shots">
+                {RECOG_SHOTS.map((src, i) => (
+                  <a key={src} href={src} target="_blank" rel="noreferrer" className={`recog__shot recog__shot--${i}`}>
+                    <img src={src} alt={c.recogShots[i]} loading="lazy" />
+                  </a>
+                ))}
+              </div>
             </div>
           </div>
         </section>

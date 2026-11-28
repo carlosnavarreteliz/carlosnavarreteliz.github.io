@@ -7,6 +7,9 @@
 // visits from named companies (client names stay off the site until he clears
 // them — see src/data/industry.js).
 //
+// The 100 Jóvenes Líderes entry (28 Nov 2026) links to the self-hosted scan of
+// his profile: the issue was not online yet when it was added.
+//
 // `date` is ISO. A "YYYY-MM" date is shown as month and year only, for items
 // whose public record gives no exact day.
 
@@ -35,6 +38,20 @@ export function newsDate(iso, language = "en") {
 }
 
 export const news = [
+  {
+    date: "2026-11-28",
+    kind: "recognition",
+    outlet: "Revista Sábado · El Mercurio",
+    url: "/recognition/sabado-100-jovenes-lideres-2026-perfil.jpg",
+    en: {
+      title: "100 Young Leaders, Chile 2026",
+      note: "Named among Chile's 100 Young Leaders of 2026 by Revista Sábado and Universidad Adolfo Ibáñez, for his work in artificial intelligence and in trying to understand its impact on work, politics and society.",
+    },
+    es: {
+      title: "100 Jóvenes Líderes, Chile 2026",
+      note: "Elegido entre los 100 Jóvenes Líderes de Chile 2026 por Revista Sábado y la Universidad Adolfo Ibáñez, por su trabajo en inteligencia artificial y por intentar entender su impacto en el trabajo, la política y la sociedad.",
+    },
+  },
   {
     date: "2026-09-24",
     kind: "project",
