@@ -23,8 +23,8 @@ const PAGES = {
   "/": {
     priority: 1.0,
     changefreq: "weekly",
-    sources: ["src/pages/index.js", "src/data", "src/components", "static/gallery", "static/carlos-navarrete.jpg"],
-    images: () => ["/carlos-navarrete.jpg", ...galleryImages()],
+    sources: ["src/pages/index.js", "src/data", "src/components", "static/carlos-navarrete.jpg"],
+    images: () => ["/carlos-navarrete.jpg"],
   },
   "/research/": {
     priority: 0.9,
@@ -35,6 +35,12 @@ const PAGES = {
     priority: 0.8,
     changefreq: "monthly",
     sources: ["src/pages/op-ed.jsx", "src/data/columns.js"],
+  },
+  "/about/": {
+    priority: 0.7,
+    changefreq: "monthly",
+    sources: ["src/pages/about.jsx", "src/data/gallery.js", "static/gallery"],
+    images: () => galleryImages(),
   },
   "/courses/": {
     priority: 0.7,

@@ -1,12 +1,10 @@
 // ── Typography ───────────────────────────────────────────────────────────────
-// From the "Línea ilustrada" system: Shantell Sans is the drawn hand (titles,
-// and in its 500 weight the handwritten asides), IBM Plex Sans is for reading,
-// Roboto Mono for kickers, numbers and signatures. All self-hosted in
-// static/fonts/linea/.
-$font-display: 'Shantell Sans', 'Comic Neue', system-ui, sans-serif;
-$font-text: 'IBM Plex Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
-$font-accent: 'Shantell Sans', 'Comic Neue', system-ui, sans-serif;
-$font-mono: 'Roboto Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+// Mozilla Headline / Mozilla Text carry the voice; Instrument Serif italic is
+// the accent hand, used only for short asides and tag rows.
+$font-display: 'Mozilla Headline', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+$font-text: 'Mozilla Text', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+$font-accent: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+$font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
 
 // ── Palette ──────────────────────────────────────────────────────────────────
 // A tonal blue: everything is the same hue family, separated by lightness.

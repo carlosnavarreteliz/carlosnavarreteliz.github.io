@@ -14,7 +14,8 @@ const t = {
     role: "Assistant Professor",
     contactA: "Thesis and",
     contactB: "research students",
-    contactText: "I supervise theses at the Faculty of Engineering on generative AI and what it is doing to work, education and public argument. Write to me with what interests you, or ask what is open.",
+    contactStatus: "closed until 2028-1",
+    contactText: "I am not taking new thesis students until the 2028-1 semester. The theses I supervise at the Faculty of Engineering deal with generative AI and what it is doing to work, education and public argument. If you want to work on this from 2028 on, write to me.",
     contactGo: "cnavarretel@udec.cl",
   },
   es: {
@@ -25,7 +26,8 @@ const t = {
     role: "Profesor Asistente",
     contactA: "Estudiantes de tesis",
     contactB: "e investigación",
-    contactText: "Dirijo memorias de título en la Facultad de Ingeniería sobre IA generativa y lo que está cambiando en el trabajo, la educación y la discusión pública. Escríbeme y cuéntame qué te interesa, o pregúntame qué temas están abiertos.",
+    contactStatus: "cupos cerrados hasta 2028-1",
+    contactText: "No estoy recibiendo nuevos tesistas hasta el semestre 2028-1. Las memorias que dirijo en la Facultad de Ingeniería tratan sobre IA generativa y lo que está cambiando en el trabajo, la educación y la discusión pública. Si te interesa trabajar en esto desde 2028, escríbeme.",
     contactGo: "cnavarretel@udec.cl",
   },
 };
@@ -125,7 +127,7 @@ export default function Courses() {
         </div>
 
         <div style={{marginTop: "clamp(3rem, 6vw, 4.5rem)", textAlign: "center"}} className="reveal">
-          <span className="slash slash--accent">{language === "es" ? "abierto" : "open"}</span>
+          <span className="slash">{c.contactStatus}</span>
           <h2 className="t-head t-head--tight" style={{marginTop: "1rem", fontSize: "1.75rem"}}>
             {c.contactA}
             <span style={{display: "block"}}>{c.contactB}</span>

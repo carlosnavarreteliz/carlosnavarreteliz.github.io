@@ -4,6 +4,7 @@ import Footer from "../components/Footer";
 import {Seo} from "../components/Seo";
 import {useLanguage} from "../helpers/useLanguage";
 import {useReveal} from "../helpers/useReveal";
+import {AntesAhora} from "../components/Linea";
 import {columns, THEMES, formatDate, columnTitle, columnLede} from "../data/columns";
 
 const t = {
@@ -17,6 +18,12 @@ const t = {
     count: (n) => `${n} ${n === 1 ? "column" : "columns"}`,
     empty: "No columns in this theme yet.",
     source: "Every column, at the source",
+
+    vsKicker: "Before / now · 03",
+    vsTitle: ["The machine went from copying to ", "writing", ""],
+    vsLead: "The printing press made copying cheap. Generative AI makes drafting cheap. My columns ask what happens to the person who signs.",
+    vsBefore: {icon: "tipo-movil", year: "c. 1450", title: "Movable type", text: "The same text, a thousand times, without a scribe."},
+    vsAfter: {icon: "ia-juguete", year: "Today", title: "A language model", text: "A new text every time, without an author. Someone still winds it up."},
   },
   es: {
     label: "el mostrador · 2025-2026",
@@ -28,6 +35,12 @@ const t = {
     count: (n) => `${n} ${n === 1 ? "columna" : "columnas"}`,
     empty: "Todavía no hay columnas sobre este tema.",
     source: "Todas las columnas en El Mostrador",
+
+    vsKicker: "Antes / ahora · 03",
+    vsTitle: ["La máquina pasó de copiar a ", "escribir", ""],
+    vsLead: "La imprenta abarató copiar. La IA generativa abarata redactar. Mis columnas preguntan qué pasa con quien firma.",
+    vsBefore: {icon: "tipo-movil", year: "c. 1450", title: "Tipos móviles", text: "El mismo texto mil veces, sin copista."},
+    vsAfter: {icon: "ia-juguete", year: "Hoy", title: "Un modelo de lenguaje", text: "Un texto nuevo cada vez, sin autor. Igual alguien le da cuerda."},
   },
 };
 
@@ -153,6 +166,19 @@ function OpEdPage() {
           </a>
         </div>
       </main>
+
+      <section className="section band-soft">
+        <div className="wrap reveal">
+          <AntesAhora
+            kicker={c.vsKicker}
+            title={c.vsTitle}
+            lead={c.vsLead}
+            before={c.vsBefore}
+            after={c.vsAfter}
+            firma="carlosnavarrete.cl"
+          />
+        </div>
+      </section>
 
       <Footer language={language} />
     </>

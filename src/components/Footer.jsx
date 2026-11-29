@@ -1,5 +1,6 @@
 import React from "react";
 import Logo from "./Logo";
+import {SocialIcon} from "./SocialIcons";
 
 const t = {
   en: {
@@ -31,10 +32,10 @@ const t = {
 };
 
 const elsewhere = [
-  {label: "Google Scholar", url: "https://scholar.google.com/citations?user=JqTxoC0AAAAJ&hl=en"},
-  {label: "GitHub", url: "https://github.com/cnavarreteliz"},
-  {label: "LinkedIn", url: "https://www.linkedin.com/in/cnavarreteliz/"},
-  {label: "X", url: "https://x.com/cnavarreteliz"},
+  {icon: "scholar", label: "Google Scholar", url: "https://scholar.google.com/citations?user=JqTxoC0AAAAJ&hl=en"},
+  {icon: "github", label: "GitHub", url: "https://github.com/cnavarreteliz"},
+  {icon: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/cnavarreteliz/"},
+  {icon: "x", label: "X", url: "https://x.com/cnavarreteliz"},
 ];
 
 export default function Footer({language = "en"}) {
@@ -60,9 +61,11 @@ export default function Footer({language = "en"}) {
                 <Logo size={34} tone="#ffffff" lens="#6fa8cf" />
                 <span
                   style={{
-                    fontFamily: "'Shantell Sans', sans-serif",
-                    fontWeight: 800,
-                    fontSize: "1.2rem",
+                    fontFamily: "'Mozilla Headline', sans-serif",
+                    fontWeight: 500,
+                    fontSize: "1.05rem",
+                    letterSpacing: "0.055em",
+                    textTransform: "uppercase",
                     color: "#fff",
                   }}
                 >
@@ -105,8 +108,8 @@ export default function Footer({language = "en"}) {
               <ul style={{display: "grid", gap: "0.55rem"}}>
                 {elsewhere.map((l) => (
                   <li key={l.url}>
-                    <a href={l.url} target="_blank" rel="noreferrer" style={{fontSize: "0.9375rem"}}>
-                      {l.label} ↗
+                    <a href={l.url} target="_blank" rel="noreferrer" style={{fontSize: "0.9375rem", display: "inline-flex", alignItems: "center", gap: "0.5rem"}}>
+                      <SocialIcon name={l.icon} size={15} /> {l.label} ↗
                     </a>
                   </li>
                 ))}

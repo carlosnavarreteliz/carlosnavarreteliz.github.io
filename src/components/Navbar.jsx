@@ -1,26 +1,21 @@
 import React, {useState, useEffect} from "react";
 import Logo from "./Logo";
+import {SocialIcon} from "./SocialIcons";
 
 const navLabels = {
   en: [
-    {href: "/#revolucion", label: "Revolution"},
-    {href: "/#lines", label: "Research"},
-    {href: "/#method", label: "Method"},
     {href: "/#work", label: "Work"},
     {href: "/#writing", label: "Writing"},
-    {href: "/#trajectory", label: "Trajectory"},
     {href: "/research/", label: "Publications"},
     {href: "/courses/", label: "Teaching"},
+    {href: "/about/", label: "About"},
   ],
   es: [
-    {href: "/#revolucion", label: "Revolución"},
-    {href: "/#lines", label: "Investigación"},
-    {href: "/#method", label: "Método"},
     {href: "/#work", label: "Proyectos"},
     {href: "/#writing", label: "Columnas"},
-    {href: "/#trajectory", label: "Trayectoria"},
     {href: "/research/", label: "Publicaciones"},
     {href: "/courses/", label: "Docencia"},
+    {href: "/about/", label: "Sobre mí"},
   ],
 };
 
@@ -85,6 +80,16 @@ export default function Navbar({language = "en", setLanguage}) {
           </div>
 
           <div style={{display: "flex", alignItems: "center", gap: "0.6rem"}}>
+            <a
+              href="https://www.linkedin.com/in/cnavarreteliz/"
+              target="_blank"
+              rel="noreferrer"
+              className="nav__icon"
+              aria-label="LinkedIn"
+              title="LinkedIn"
+            >
+              <SocialIcon name="linkedin" size={16} />
+            </a>
             {setLanguage && (
               <div className="nav__lang" role="group" aria-label="Language">
                 <button type="button" onClick={() => setLanguage("en")} aria-pressed={language === "en"}>
