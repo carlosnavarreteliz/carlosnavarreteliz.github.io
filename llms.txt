@@ -1,0 +1,108 @@
+# Carlos Navarrete
+
+> Carlos Navarrete is Assistant Professor at the Faculty of Engineering, Universidad de Concepción (Chile), deputy director of its Center for Data and Artificial Intelligence (CDIA) and associate researcher at the Millennium Nucleus MEPOP. He studies generative AI as the industrial revolution of our time: its effects on work, education, public debate and democracy.
+
+Key facts:
+
+- Full name: Carlos Navarrete Lizama. Title: Dr. Eng.
+- Assistant Professor (Profesor Asistente), Faculty of Engineering, Universidad de Concepción (UdeC), Concepción, Chile.
+- Deputy Director (Subdirector), Center for Data and Artificial Intelligence (CDIA, Centro de Datos e Inteligencia Artificial), UdeC.
+- Associate researcher (investigador adjunto), Millennium Nucleus MEPOP (Núcleo Milenio para el Estudio de la Política, Opinión Pública y Medios en Chile).
+- PhD (Dr. Eng.), Université de Toulouse; thesis "Unraveling Citizen Division and Polarization during Elections" (2023).
+- Research: generative AI as the industrial revolution of our time and its effects on work, education, public debate and democracy; electoral divisiveness and political polarization; the economic geography of innovation.
+- Recognition: named one of Chile's 100 Young Leaders 2026 (100 Jóvenes Líderes) by Revista Sábado (El Mercurio) and Universidad Adolfo Ibáñez.
+- Best-known paper: "Understanding political divisiveness using online participation data from the 2022 French and Brazilian presidential elections", Nature Human Behaviour (2023).
+- Projects and platforms listed on the site were built by teams; he co-led or helped build them.
+- Thesis students: not accepting new thesis students until the 2028-1 semester.
+- Contact: cnavarretel@udec.cl
+- Languages: the site is bilingual. English and Spanish share the same URLs (a toggle switches language in the browser); the HTML served to crawlers is English. His opinion columns are written in Spanish.
+
+En español: Carlos Navarrete es Profesor Asistente de la Facultad de Ingeniería de la Universidad de Concepción (Chile), subdirector de su Centro de Datos e Inteligencia Artificial (CDIA) e investigador adjunto del Núcleo Milenio MEPOP. Estudia la IA generativa como la revolución industrial de nuestro tiempo: sus efectos en el trabajo, la educación, la discusión pública y la democracia. Fue elegido uno de los 100 Jóvenes Líderes de Chile 2026 (Revista Sábado de El Mercurio y Universidad Adolfo Ibáñez). No está recibiendo nuevos tesistas hasta el semestre 2028-1. Contacto: cnavarretel@udec.cl.
+
+## Pages
+
+- [Home](https://carlosnavarrete.cl/): Carlos Navarrete, Assistant Professor at Universidad de Concepción and CDIA deputy director, studies how generative AI is changing work, education and democracy.
+- [About](https://carlosnavarrete.cl/about/): Career, research lines and AI-first method of Carlos Navarrete, Assistant Professor at Universidad de Concepción and one of Chile's 100 Young Leaders 2026.
+- [Research](https://carlosnavarrete.cl/research/): Carlos Navarrete's publications on electoral divisiveness, polarization and the geography of innovation, in Nature Human Behaviour, Research Policy and more.
+- [Op-ed](https://carlosnavarrete.cl/op-ed/): 17 opinion columns by Carlos Navarrete in El Mostrador (in Spanish) on generative AI, employment, education and democracy in Chile, published since 2025.
+- [Teaching](https://carlosnavarrete.cl/courses/): Carlos Navarrete's courses at Universidad de Concepción: Generative AI, Data Visualization and Multivariate Statistics. No new thesis students until 2028-1.
+
+## Publications
+
+- [Surging scientific capabilities in cities worldwide after significant earthquakes](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5211336): Global Environmental Change, 2026.
+- ['It's the economy, stupid': mapping electoral divisiveness in Chile from 1989 to 2021](https://www.tandfonline.com/doi/full/10.1080/21681376.2025.2518158): Regional Studies, Regional Science, 2025 (12 (1), 554–573).
+- [Talent is Everywhere, Mobility is Not: Mapping the Topological Anchors of Educational Pathways](https://arxiv.org/abs/2512.16457): preprint, arXiv:2512.16457, 2025.
+- [Mapping Election Polarization and Competitiveness using Election Results](https://arxiv.org/abs/2308.10862): preprint, arXiv:2308.10862, 2024.
+- [Understanding political divisiveness using online participation data from the 2022 French and Brazilian presidential elections](https://www.nature.com/articles/s41562-023-01755-x): Nature Human Behaviour, 2023.
+- [Measuring and controlling divisiveness in rank aggregation](https://arxiv.org/abs/2306.08511): preprint, arXiv:2306.08511, 2023.
+- [Unraveling Citizen Division and Polarization during Elections](https://theses.hal.science/tel-04424764): doctoral thesis, Université Paul Sabatier — Toulouse III, 2023.
+- [The scientific and technological cross-space: is technological diversification driven by scientific endogenous capacity?](https://www.sciencedirect.com/science/article/abs/pii/S0048733320300950): Research Policy, 2022 (51 (8), 104016).
+- [Patents as indicators of the technological position of countries on a global level?](https://link.springer.com/article/10.1007/s11192-022-04268-y): Scientometrics, 2022 (127 (3), 1233–1246).
+- [Google Scholar profile](https://scholar.google.com/citations?user=JqTxoC0AAAAJ): complete, current list of publications and citations.
+
+## Opinion columns in El Mostrador (17, in Spanish)
+
+- [Primero existe la inteligencia artificial, luego pienso](https://www.elmostrador.cl/noticias/opinion/columnas/2026/08/17/primero-existe-la-inteligencia-artificial-luego-pienso/): 17 Aug 2026. In English: "First artificial intelligence exists, then I think". What we should be asking is how we build critical thinking, and how we learn to live with error. As long as we measure only the perfection of the answer and overlook the reasoning behind it, we will have condemned the «I think» Descartes placed at the centre to ride in the last carriage.
+- [El costo de dar las gracias](https://www.elmostrador.cl/noticias/opinion/columnas/2026/07/17/el-costo-de-dar-las-gracias/): 17 Jul 2026. In English: "The cost of saying thank you". For the first time in history, millions of people hold daily conversations with something that speaks like a human but is not one. That space is quietly becoming where we rehearse how we treat whoever answers us.
+- [¿Serán las licencias de inteligencia artificial el nuevo impuesto al empleo?](https://www.elmostrador.cl/noticias/opinion/columnas/2026/05/24/seran-las-licencias-de-inteligencia-artificial-el-nuevo-impuesto-al-empleo/): 24 May 2026. In English: "Will AI licences become the new tax on employment?". Higher access costs, weaker bargaining power over wages and the sense of an unbridgeable productivity gap together make fertile ground for social discontent and the rise of populist narratives.
+- [Fin de la gratuidad para mayores de 30 años: un portazo a la clase media técnica](https://www.elmostrador.cl/noticias/opinion/columnas/2026/03/31/fin-de-la-gratuidad-para-mayores-de-30-anos-un-portazo-a-la-clase-media-tecnica/): 31 Mar 2026. In English: "Ending free tuition for over-30s: a door slammed on the technical middle class". A 30-year-old studying for a technical degree is not only after a credential; they are giving up time with their children or at work to improve their future, in a system that is now closing the door on them.
+- [La rebelión de la humanidad contra las máquinas: ¿un futuro distópico?](https://www.elmostrador.cl/noticias/opinion/columnas/2026/03/16/la-rebelion-de-la-humanidad-contra-las-maquinas-un-futuro-distopico/): 16 Mar 2026. In English: "Humanity's rebellion against the machines: a dystopian future?". The fear of being replaced by artificial intelligence is not unfounded; it is felt daily, especially far from the places where the technology is being built.
+- [El laberinto de la movilidad social y el rol de las universidades regionales](https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/28/el-laberinto-de-la-movilidad-social-y-el-rol-de-las-universidades-regionales/): 28 Jan 2026. In English: "The maze of social mobility and the role of regional universities". Where a student comes from dictates where they end up: those who start with the best conditions enjoy every structural advantage, while the rest must offset an unequal school system with exceptional performance.
+- [La silenciosa erosión de la educación pública](https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/13/la-silenciosa-erosion-de-la-educacion-publica/): 13 Jan 2026. In English: "The quiet erosion of public education". Give or take a figure, we can always tell ourselves the story we want. Inside an ideological dispute, data is used to confirm existing worldviews far more often than to confront the structural problems it reveals.
+- [Yo, humano](https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/02/yo-humano/): 2 Jan 2026. In English: "I, human". If we do not act now to anticipate its costs and benefits and distribute them fairly, AI can become a powerful catalyst for social discontent. Anti-AI populist rhetoric will thrive in that vacuum, finding an ideal enemy in the technology.
+- [El destino de dirigir a Chile](https://www.elmostrador.cl/noticias/opinion/columnas/2025/12/11/el-destino-de-dirigir-a-chile/): 11 Dec 2025. In English: "The task of governing Chile". Governing Chile with a regional eye is not just about announcing the end of presidential delegates or promising more public infrastructure outside the capital.
+- [Inteligencia artificial, desigualdad real: el costo social de un acceso desigual a la IA](https://www.elmostrador.cl/noticias/opinion/columnas/2025/12/03/inteligencia-artificial-desigualdad-real-el-costo-social-de-un-acceso-desigual-a-la-ia/): 3 Dec 2025. In English: "Artificial intelligence, real inequality: the social cost of unequal access". Unless we take up the debate with ambition and policies that reach beyond corporate and academic niches, the spread of AI risks becoming an amplifier of inequality.
+- [Elecciones: Chile es un pueblo al sur y al norte de Santiago](https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/18/elecciones-chile-es-un-pueblo-al-sur-y-al-norte-de-santiago/): 18 Nov 2025. In English: "Elections: Chile is a country south and north of Santiago". History is clear on this: extreme movements do not emerge because citizens suddenly turn radical, but because centralist elites stop providing answers.
+- [La indiferencia frente a la verdad en la era digital](https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/08/la-indiferencia-frente-a-la-verdad-en-la-era-digital/): 8 Nov 2025. In English: "Indifference to the truth in the digital age". This did not begin with artificial intelligence or social media: first came conspiracy theories; today it is the passive acceptance of information without reflection or cross-checking.
+- [La inteligencia artificial y la destrucción de empleos en Chile](https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/02/la-inteligencia-artificial-y-la-destruccion-de-empleos-en-chile/): 2 Nov 2025. In English: "Artificial intelligence and the destruction of jobs in Chile". Perhaps the real debate in this election is not how many jobs are created or destroyed today, but what kind of work can be generated tomorrow.
+- [Regiones vs. Santiago: la segunda lectura de las presidenciales](https://www.elmostrador.cl/noticias/opinion/columnas/2025/10/28/regiones-vs-santiago-la-segunda-lectura-de-las-presidenciales/): 28 Oct 2025. In English: "Regions vs. Santiago: the second reading of the presidential race". When the results of 16 November come in, the conversation will not only be about who wins, but about where they win.
+- [Cómo ganar una elección presidencial: divide y vencerás](https://www.elmostrador.cl/noticias/opinion/columnas/2025/10/18/como-ganar-una-eleccion-presidencial-divide-y-venceras/): 18 Oct 2025. In English: "How to win a presidential election: divide and conquer". On the strategies of polarisation and electoral division at work in contemporary presidential races.
+- [Primarias presidenciales: ¿para qué?](https://www.elmostrador.cl/noticias/opinion/columnas/2025/08/02/primarias-presidenciales-para-que/): 2 Aug 2025. In English: "Presidential primaries: what for?". On the role and the effectiveness of presidential primaries in the Chilean political system.
+- [El criptoescándalo y la supervivencia política de Javier Milei](https://www.elmostrador.cl/noticias/opinion/columnas/2025/03/03/el-criptoescandalo-y-la-supervivencia-politica-de-javier-milei/): 3 Mar 2025. In English: "The crypto scandal and Javier Milei's political survival". On what the cryptocurrency scandal implies for the Argentine president's political standing.
+- [Author page at El Mostrador](https://www.elmostrador.cl/autor/carlos-navarrete/): every column at the source.
+
+## Teaching (Faculty of Engineering, Universidad de Concepción)
+
+- [Generative Artificial Intelligence](https://carlosnavarrete.cl/courses/): Spring 2025, Spring 2026. Foundations and applications of generative models: architectures, prompting and evaluation, fine-tuning, retrieval, and what it actually takes to put a model in front of real users without it falling over.
+- [Data Visualization](https://carlosnavarrete.cl/courses/): Fall 2024, 2025, 2026. Theory and practice of visual communication: encodings that survive scrutiny, interaction that earns its complexity, and the discipline of building the one chart that has to change a decision.
+- [Multivariate Statistical Analysis](https://carlosnavarrete.cl/courses/): Fall 2025, Fall 2026. Linear and logistic regression, principal component analysis and clustering, applied end to end on real industrial-engineering data.
+
+## Projects online (built with teams)
+
+- [PuroChile](https://purochile.ai): A reconciliation protocol for AI agents. A protocol so AI agents reconcile sources instead of just reading them: every figure is rebuilt from its parts and checked against the official source. Developed at the CDIA, tested on Chile's public data.
+- [AI World](https://aiworld.eu): Global AI capability mapping. Mapping the world's artificial-intelligence capabilities: who can build what, and where.
+- [All projects, including archived ones](https://carlosnavarrete.cl/#work)
+
+## Profiles and institutions
+
+- [Google Scholar](https://scholar.google.com/citations?user=JqTxoC0AAAAJ)
+- [LinkedIn](https://www.linkedin.com/in/cnavarreteliz/)
+- [GitHub](https://github.com/cnavarreteliz)
+- [X](https://x.com/cnavarreteliz)
+- [El Mostrador author page](https://www.elmostrador.cl/autor/carlos-navarrete/)
+- [CDIA, Universidad de Concepción](https://cdia.udec.cl): Center for Data and Artificial Intelligence, where he is deputy director.
+- [Millennium Nucleus MEPOP](https://mepop.cl): where he is an associate researcher.
+- [Faculty of Engineering, Universidad de Concepción](https://fi.udec.cl)
+
+## Optional
+
+- [Full text of every page](https://carlosnavarrete.cl/llms-full.txt): the English text of the whole site, plus the Spanish originals of the columns.
+- [Sitemap](https://carlosnavarrete.cl/sitemap.xml)
+- [100 Young Leaders, Chile 2026](https://carlosnavarrete.cl/recognition/sabado-100-jovenes-lideres-2026-perfil.jpg): Recognition, Revista Sábado · El Mercurio, 28 Nov 2026. Named among Chile's 100 Young Leaders of 2026 by Revista Sábado and Universidad Adolfo Ibáñez, for his work in artificial intelligence and in trying to understand its impact on work, politics and society.
+- [Measuring anti-AI sentiment: a VRID Iniciación 2026 grant](https://noticias.udec.cl/vrid-iniciacion-2026-adjudica-18-proyectos-para-impulsar-el-inicio-de-nuevas-trayectorias-investigativas/): Project, Noticias UdeC, 6 Nov 2026. One of 18 projects funded by UdeC's VRID Iniciación 2026 call for early-career researchers. It sets out to measure rejection of today's technological change, or anti-AI sentiment, and links it to the populist logic of the Luddites.
+- [A platform to track the university's Minors](https://noticias.udec.cl/udec-presenta-plataforma-para-fortalecer-la-gestion-y-seguimiento-de-los-minors/): Project, Noticias UdeC, 24 Sep 2026. Built by four Industrial Engineering students under his and Jorge Maluenda's lead, and presented to the Office of Teaching so the whole university can follow each student's progress towards certification.
+- [AI as a geopolitical conflict](https://www.radioudec.cl/frenar-la-ia-especialista-aborda-riesgos-y-desafios-de-la-inteligencia-artificial/): Interview, Radio UdeC, 21 Sep 2026. On whether AI can be slowed down: a contest between the United States and China over whose companies hold our data, models able to find and exploit vulnerabilities, and a Latin America still outside the global conversation.
+- [AI Agents and Data Analysis](https://cdia.udec.cl/2026/08/11/curso-agentes-de-ia-y-analisis-de-datos/): Course, CDIA UdeC, 4 Sep 2026. A full-day course for professionals at the UdeC Santiago campus: dashboards and exploratory analysis driven by AI agents.
+- [AI Agents and Machine Learning I](https://cdia.udec.cl/2026/06/04/curso-agentes-de-ia-y-machine-learning-i/): Course, CDIA UdeC, Jun 2026. The data-analytics module of the CDIA course, with AI agents doing the exploratory work alongside the analyst.
+- [AI-driven cyberattacks are a structural shift](https://noticias.udec.cl/ciberataques-mas-sofisticados-con-uso-de-ia-especialistas-analizan-escenario-de-riesgo-y-aprendizajes-para-la-seguridad-digital/): Interview, Noticias UdeC, 1 Jun 2026. The models that got good at solving problems also got good at finding holes: flaws that went unnoticed for fifteen or twenty years are exposed overnight.
+- [AI for writing, reviewing and finding research gaps](https://fi.udec.cl/investigacion-impacto-e-inteligencia-artificial-centraron-jornada-de-publicaciones-cientificas-en-ingenieria-udec/): Talk, Facultad de Ingeniería UdeC, 25 May 2026. With Ian Scott, at the Faculty's day on scientific publishing: AI tools for communicating results, spotting gaps in the literature and supporting editorial review.
+- [Data and AI, in front of the alumni](https://fi.udec.cl/ingenieria-e-inteligencia-artificial-activan-el-dialogo-en-encuentro-alumni-udec-2026/): Talk, Facultad de Ingeniería UdeC, 29 Jan 2026. At the UdeC Alumni Meeting 2026, with Karla Cerda, CDIA's director of operations: what data and AI change in processes, decisions and the industries that use them.
+- [Real or artificial? AI and the way we communicate](https://noticias.udec.cl/iii-encuentro-interprogramas-de-doctorados-en-linguistica-destaco-el-lenguaje-como-puente-interdisciplinario/): Talk, Noticias UdeC, 25 Nov 2025. Opening keynote of the III Inter-programme Meeting of Doctorates in Linguistics: telling human text from machine text keeps getting harder, and that is the new normal.
+- [Talking economics, AI and politics](https://sites.google.com/view/marcelaparada/presentations): Talk, Ingeniería Civil Industrial UdeC, 25 Nov 2025. A conversation for Industrial Engineering students, given jointly with economist Marcela Parada-Contzen.
+- [What AI asks of Industrial Engineering](https://fi.udec.cl/ingenieria-civil-industrial-fortalece-su-red-de-alumni-en-exitoso-dii-summit-2025/): Talk, Facultad de Ingeniería UdeC, 13 Nov 2025. At the DII Summit 2025, the department's alumni meeting: the challenges artificial intelligence now sets for its teaching and research.
+- [AI in the classroom: uses and risks](https://fi.udec.cl/facultad-de-ingenieria-realizo-la-x-jornada-de-educacion-en-ingenieria/): Workshop, Facultad de Ingeniería UdeC, 20 Aug 2025. A workshop for faculty at the X Conference on Engineering Education.
+- [Bots and polarisation in the presidential campaign](https://noticias.udec.cl/bots-y-polarizacion-academico-udec-analiza-impacto-de-la-desinformacion-digital-en-campanas-presidenciales/): Interview, Noticias UdeC, 29 Jul 2025. How to recognise automated accounts, and why they never need to change anyone's mind: amplifying some narratives is enough to deepen the emotional rejection of those who think differently.
+- [Rethinking systems through complexity](https://fi.udec.cl/repensar-los-sistemas-desde-la-complejidad-jeannette-von-wolfersdorff-presento-su-nuevo-libro-en-la-fi-udec/): Panel, Facultad de Ingeniería UdeC, 13 Jun 2025. Panel at the launch of Jeannette von Wolfersdorff's book, with Marcela Angulo and Álvaro Ananías: how those ideas reach public policy, business and professional training.
+- [AI in academia](https://noticias.udec.cl/conversatorio-udec-abordo-los-desafios-y-oportunidades-del-uso-de-la-inteligencia-artificial-en-la-academia/): Panel, Noticias UdeC, 16 May 2025. Panellist on AI in teaching at the university-wide conversation organised by [genIA] UdeC, representing the Faculty of Engineering.
+- [Teaching distinction, Faculty of Engineering](https://noticias.udec.cl/ingenieria-udec-celebra-su-ix-encuentro-con-relevantes-hitos-y-proyeccion-de-futuro/): Recognition, Noticias UdeC, 31 Jan 2025. Among the faculty recognised for their students' evaluations at the IX Engineering Meeting.
+- [mo2: how much is your time worth?](https://fi.udec.cl/cuanto-vale-tu-tiempo-con-la-plataforma-mo2-podras-saberlo/): Project, Facultad de Ingeniería UdeC, 22 May 2024. With Sebastián Astroza and Juan Antonio Carrasco, a platform that records how people use their time and travel, and puts a value on it.

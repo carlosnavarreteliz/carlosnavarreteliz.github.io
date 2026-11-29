@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 200" width="220" height="200"><defs><pattern id="plaid" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(6)">
+<rect width="18" height="18" fill="#2a6799"></rect>
+<rect x="5" y="0" width="3" height="18" fill="#cfe0ee" opacity=".75"></rect>
+<rect x="0" y="5" width="18" height="3" fill="#cfe0ee" opacity=".55"></rect>
+<rect x="13" y="0" width="1" height="18" fill="#fff" opacity=".7"></rect>
+<rect x="0" y="13" width="18" height="1" fill="#fff" opacity=".7"></rect>
+</pattern></defs><path d="M37.0 178 Q29.0 192 62.0 194 L162.0 194 Q197.0 190 187.0 176 Q112 168 37.0 178 Z" fill="#eef1f4"></path>
+<ellipse cx="112" cy="182" rx="50" ry="6" fill="#dfe4e9"></ellipse>
+<path d="M110 36 Q60 30 40 80 Q30 120 50 160 Q58 176 70 178" stroke-dasharray="1 6" stroke-width="3.4" fill="none" stroke="#36404a" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="102" y="34" width="16" height="12" rx="3" fill="#ffffff" stroke="#36404a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></rect>
+<circle cx="110" cy="30" r="7" fill="#ffffff" stroke="#36404a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></circle>
+<circle cx="110" cy="108" r="62" fill="#ffffff" stroke="#36404a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></circle>
+<path d="M150 58 A62 62 0 0 1 150 158 A56 56 0 0 0 150 58 Z" fill="#dfe4e9"></path>
+<circle cx="110" cy="108" r="62" fill="none" stroke="#36404a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></circle>
+<circle cx="110" cy="108" r="52" fill="none" stroke="#36404a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></circle>
+<path d="M110 60 L110 68 M110 148 L110 156 M62 108 L70 108 M150 108 L158 108" fill="none" stroke="#36404a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M134 66.4 L132 70 M151.6 84 L148 86 M151.6 132 L148 130 M134 149.6 L132 146 M86 149.6 L88 146 M68.4 132 L72 130 M68.4 84 L72 86 M86 66.4 L88 70" fill="none" stroke="#36404a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M110 108 L92 92" stroke-width="3.4" fill="none" stroke="#36404a" stroke-linecap="round" stroke-linejoin="round"></path>
+<path d="M110 108 L136 72" stroke-width="3.4" fill="none" stroke="#2a6799" stroke-linecap="round"></path>
+<circle cx="110" cy="108" r="4" fill="#36404a"></circle>
+</svg>
