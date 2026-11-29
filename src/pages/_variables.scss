@@ -1,10 +1,12 @@
 // ── Typography ───────────────────────────────────────────────────────────────
-// Mozilla Headline / Mozilla Text carry the voice; Instrument Serif italic is
-// the accent hand, used only for short asides and tag rows.
-$font-display: 'Mozilla Headline', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-$font-text: 'Mozilla Text', 'Helvetica Neue', Helvetica, Arial, sans-serif;
-$font-accent: 'Instrument Serif', Georgia, 'Times New Roman', serif;
-$font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace;
+// From the "Línea ilustrada" system: Shantell Sans is the drawn hand (titles,
+// and in its 500 weight the handwritten asides), IBM Plex Sans is for reading,
+// Roboto Mono for kickers, numbers and signatures. All self-hosted in
+// static/fonts/linea/.
+$font-display: 'Shantell Sans', 'Comic Neue', system-ui, sans-serif;
+$font-text: 'IBM Plex Sans', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+$font-accent: 'Shantell Sans', 'Comic Neue', system-ui, sans-serif;
+$font-mono: 'Roboto Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
 
 // ── Palette ──────────────────────────────────────────────────────────────────
 // A tonal blue: everything is the same hue family, separated by lightness.
@@ -17,12 +19,12 @@ $sink: #e2eaf3; // inset blocks
 $mist: #d2dfec; // filled milestone cards
 
 $ink: #14212e; // near-black navy
-$deep: #23394e; // headings
+$deep: #2c3a48; // headings, close to the drawings' ink
 $slate: #4f6c88; // body copy
 $steel: #7e97ad; // secondary copy
 $haze: #a4b6c8; // micro-labels, captions
 
-$accent: #2e6f9e; // the one signal — links and live things
+$accent: #2a6799; // the one signal — the same blue as the drawings' accent
 $accent-deep: #1f5075;
 $accent-wash: #c5dcee; // tinted fills
 
@@ -42,3 +44,13 @@ $nav-h: 74px;
 $radius: 16px;
 $radius-lg: 22px;
 $radius-sm: 10px;
+
+// ── Línea ilustrada tokens ───────────────────────────────────────────────────
+// The drawings' own cool greys. Grey explains; accent points.
+$lt-ink: #36404a;
+$lt-ink-muted: #6b7580;
+$lt-tone-1: #eef1f4;
+$lt-tone-2: #dfe4e9;
+$lt-tone-3: #c3cbd3;
+$lt-tone-4: #59636d;
+$lt-accent-soft: #cfe0ee;

@@ -1,7 +1,7 @@
 // News, talks, interviews and things done — the homepage "news" section.
 //
 // Every entry is backed by a public page (UdeC news, Facultad de Ingeniería,
-// CDIA, Radio UdeC), verified on 9 October 2026. Newest first.
+// CDIA, Radio UdeC), verified on 28 November 2026. Newest first.
 //
 // Deliberately left out: anything about StreamData (he left the company), and
 // visits from named companies (client names stay off the site until he clears
@@ -48,8 +48,22 @@ export const news = [
       note: "Named among Chile's 100 Young Leaders of 2026 by Revista Sábado and Universidad Adolfo Ibáñez, for his work in artificial intelligence and in trying to understand its impact on work, politics and society.",
     },
     es: {
-      title: "100 Jóvenes Líderes, Chile 2026",
-      note: "Elegido entre los 100 Jóvenes Líderes de Chile 2026 por Revista Sábado y la Universidad Adolfo Ibáñez, por su trabajo en inteligencia artificial y por intentar entender su impacto en el trabajo, la política y la sociedad.",
+      title: "100 Jóvenes Líderes de Chile 2026",
+      note: "Revista Sábado y la Universidad Adolfo Ibáñez lo eligieron entre los 100 Jóvenes Líderes de Chile 2026. Destacaron su trabajo en IA y su esfuerzo por entender su efecto en el trabajo, la política y la sociedad.",
+    },
+  },
+  {
+    date: "2026-11-06",
+    kind: "project",
+    outlet: "Noticias UdeC",
+    url: "https://noticias.udec.cl/vrid-iniciacion-2026-adjudica-18-proyectos-para-impulsar-el-inicio-de-nuevas-trayectorias-investigativas/",
+    en: {
+      title: "Measuring anti-AI sentiment: a VRID Iniciación 2026 grant",
+      note: "One of 18 projects funded by UdeC's VRID Iniciación 2026 call for early-career researchers. It sets out to measure rejection of today's technological change, or anti-AI sentiment, and links it to the populist logic of the Luddites.",
+    },
+    es: {
+      title: "Medir el sentimiento anti-IA: proyecto VRID Iniciación 2026",
+      note: "Uno de los 18 proyectos adjudicados por el concurso VRID Iniciación 2026. Busca medir el rechazo a los cambios tecnológicos actuales, el «sentimiento anti-IA», y lo vincula con la lógica populista del ludismo.",
     },
   },
   {
@@ -63,7 +77,7 @@ export const news = [
     },
     es: {
       title: "Una plataforma para seguir los Minors de la UdeC",
-      note: "Construida por cuatro estudiantes de Ingeniería Civil Industrial bajo su liderazgo y el de Jorge Maluenda, y presentada a la Dirección de Docencia para que toda la universidad siga el avance de cada estudiante hacia la certificación.",
+      note: "La construyeron cuatro estudiantes de Ingeniería Civil Industrial, liderados por él y por Jorge Maluenda. La presentaron a la Dirección de Docencia para que la UdeC siga el avance de cada estudiante hacia la certificación.",
     },
   },
   {
@@ -77,7 +91,7 @@ export const news = [
     },
     es: {
       title: "La IA como conflicto geopolítico",
-      note: "Sobre si se puede frenar la IA: una disputa entre Estados Unidos y China por quién se queda con nuestros datos, modelos capaces de encontrar y explotar vulnerabilidades, y una América Latina que aún no está en la conversación global.",
+      note: "¿Se puede frenar la IA? Estados Unidos y China disputan quién se queda con nuestros datos. Ya hay modelos capaces de hallar y explotar vulnerabilidades, mientras América Latina sigue fuera de la conversación global.",
     },
   },
   {
@@ -91,7 +105,7 @@ export const news = [
     },
     es: {
       title: "Agentes de IA y Análisis de Datos",
-      note: "Curso de jornada completa para profesionales en el Campus Santiago de la UdeC: dashboards y análisis exploratorio impulsados por agentes de IA.",
+      note: "Curso de jornada completa para profesionales, en el Campus Santiago de la UdeC. Los participantes arman dashboards y hacen análisis exploratorio con agentes de IA.",
     },
   },
   {
@@ -105,7 +119,7 @@ export const news = [
     },
     es: {
       title: "Agentes de IA y Machine Learning I",
-      note: "El módulo de analítica de datos del curso del CDIA, con agentes de IA haciendo el trabajo exploratorio junto al analista.",
+      note: "Módulo de analítica de datos del curso del CDIA. Los agentes de IA hacen el trabajo exploratorio junto al analista.",
     },
   },
   {
@@ -119,7 +133,7 @@ export const news = [
     },
     es: {
       title: "Ciberataques con IA: un cambio estructural",
-      note: "Los modelos que aprendieron a resolver problemas también aprendieron a encontrar fallas: vulnerabilidades que pasaron 15 o 20 años inadvertidas quedan expuestas de la noche a la mañana.",
+      note: "Los modelos que aprendieron a resolver problemas también aprendieron a encontrar fallas. Vulnerabilidades que nadie vio en 15 o 20 años quedan expuestas de un día para otro.",
     },
   },
   {
@@ -132,8 +146,8 @@ export const news = [
       note: "With Ian Scott, at the Faculty's day on scientific publishing: AI tools for communicating results, spotting gaps in the literature and supporting editorial review.",
     },
     es: {
-      title: "IA para escribir, revisar y encontrar brechas de investigación",
-      note: "Junto a Ian Scott, en la jornada de publicaciones científicas de la Facultad: herramientas de IA para divulgar resultados, identificar nichos en la literatura y apoyar la revisión editorial.",
+      title: "IA para escribir, revisar y detectar vacíos en la literatura",
+      note: "Junto a Ian Scott, en la jornada de publicaciones científicas de la Facultad. Presentaron herramientas de IA para divulgar resultados, encontrar nichos de investigación y apoyar la revisión editorial.",
     },
   },
   {
@@ -146,8 +160,8 @@ export const news = [
       note: "At the UdeC Alumni Meeting 2026, with Karla Cerda, CDIA's director of operations: what data and AI change in processes, decisions and the industries that use them.",
     },
     es: {
-      title: "Datos e IA, frente a los egresados",
-      note: "En el Encuentro Alumni UdeC 2026, junto a Karla Cerda, directora de Operaciones del CDIA: qué cambian los datos y la IA en los procesos, las decisiones y las industrias que los usan.",
+      title: "Datos e IA ante los egresados",
+      note: "En el Encuentro Alumni UdeC 2026, junto a Karla Cerda, directora de Operaciones del CDIA. Explicaron cómo los datos y la IA cambian los procesos, las decisiones y las industrias que los usan.",
     },
   },
   {
@@ -161,7 +175,7 @@ export const news = [
     },
     es: {
       title: "¿Real o artificial? El influjo de la IA en nuestras formas de comunicar",
-      note: "Charla magistral inaugural del III Encuentro Interprogramas de Doctorados en Lingüística: distinguir un texto humano de uno generado por IA es cada vez más difícil, y esa es la nueva normalidad.",
+      note: "Charla magistral inaugural del III Encuentro Interprogramas de Doctorados en Lingüística. Cada vez cuesta más distinguir un texto humano de uno generado por IA. Esa es la nueva normalidad.",
     },
   },
   {
@@ -175,7 +189,7 @@ export const news = [
     },
     es: {
       title: "Conversando sobre economía, inteligencia artificial y política",
-      note: "Una conversación para estudiantes de Ingeniería Civil Industrial, en conjunto con la economista Marcela Parada-Contzen.",
+      note: "Conversación con estudiantes de Ingeniería Civil Industrial, junto a la economista Marcela Parada-Contzen.",
     },
   },
   {
@@ -189,7 +203,7 @@ export const news = [
     },
     es: {
       title: "Lo que la IA le exige a la Ingeniería Industrial",
-      note: "En el DII Summit 2025, el encuentro de egresados del Departamento: los desafíos que la inteligencia artificial le pone hoy a su docencia e investigación.",
+      note: "En el DII Summit 2025, encuentro de egresados del Departamento. Abordó los desafíos que hoy plantea la inteligencia artificial a su docencia e investigación.",
     },
   },
   {
@@ -217,7 +231,7 @@ export const news = [
     },
     es: {
       title: "Bots y polarización en la campaña presidencial",
-      note: "Cómo reconocer cuentas automatizadas, y por qué no necesitan cambiarle la idea a nadie: basta con amplificar ciertas narrativas para profundizar el rechazo emocional hacia quien piensa distinto.",
+      note: "Cómo reconocer cuentas automatizadas. Los bots no necesitan convencer a nadie: les basta amplificar ciertas narrativas para profundizar el rechazo emocional hacia quien piensa distinto.",
     },
   },
   {
@@ -231,7 +245,7 @@ export const news = [
     },
     es: {
       title: "Repensar los sistemas desde la complejidad",
-      note: "Panel en la presentación del libro de Jeannette von Wolfersdorff, junto a Marcela Angulo y Álvaro Ananías: cómo esas ideas llegan a la política pública, los negocios y la formación profesional.",
+      note: "Panel en el lanzamiento del libro de Jeannette von Wolfersdorff, junto a Marcela Angulo y Álvaro Ananías. Discutieron cómo esas ideas llegan a la política pública, los negocios y la formación profesional.",
     },
   },
   {
@@ -245,7 +259,7 @@ export const news = [
     },
     es: {
       title: "La IA en la academia",
-      note: "Panelista sobre IA en la docencia en el conversatorio organizado por [genIA] UdeC, en representación de la Facultad de Ingeniería.",
+      note: "Panelista en el conversatorio de [genIA] UdeC. Habló sobre IA en la docencia en representación de la Facultad de Ingeniería.",
     },
   },
   {
@@ -259,7 +273,7 @@ export const news = [
     },
     es: {
       title: "Distinción docente, Facultad de Ingeniería",
-      note: "Entre los académicos distinguidos por la evaluación de sus estudiantes en el IX Encuentro de Ingeniería.",
+      note: "Uno de los académicos distinguidos por la evaluación de sus estudiantes, en el IX Encuentro de Ingeniería.",
     },
   },
   {
@@ -273,7 +287,7 @@ export const news = [
     },
     es: {
       title: "mo2: ¿cuánto vale tu tiempo?",
-      note: "Junto a Sebastián Astroza y Juan Antonio Carrasco, una plataforma que registra cómo las personas usan su tiempo y se desplazan, y le pone valor.",
+      note: "Junto a Sebastián Astroza y Juan Antonio Carrasco. La plataforma registra cómo las personas usan su tiempo y cómo se desplazan. Luego le asigna un valor a ese tiempo.",
     },
   },
 ];

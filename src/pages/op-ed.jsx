@@ -19,15 +19,15 @@ const t = {
     source: "Every column, at the source",
   },
   es: {
-    label: "el mostrador · 2025 — 2026",
+    label: "el mostrador · 2025-2026",
     titleA: "Escribir para",
     titleB: "la discusión pública",
-    lede: "Diecisiete columnas de opinión sobre inteligencia artificial, trabajo, democracia y educación — la investigación, discutida en público, en los términos en que la discusión realmente ocurre.",
+    lede: "Diecisiete columnas de opinión sobre inteligencia artificial, trabajo, democracia y educación. Llevan la investigación al debate público, en los términos en que ese debate de verdad ocurre.",
     note: null,
     all: "Todas",
     count: (n) => `${n} ${n === 1 ? "columna" : "columnas"}`,
-    empty: "Aún no hay columnas en este tema.",
-    source: "Todas las columnas, en la fuente",
+    empty: "Todavía no hay columnas sobre este tema.",
+    source: "Todas las columnas en El Mostrador",
   },
 };
 

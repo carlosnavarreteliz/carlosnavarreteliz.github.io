@@ -2,6 +2,7 @@ import React, {useState} from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import AgentTeam from "../components/AgentTeam";
+import {Ilus, Infografia, LineaDeTiempo, AntesAhora} from "../components/Linea";
 import {Seo} from "../components/Seo";
 import {useLanguage} from "../helpers/useLanguage";
 import {useReveal} from "../helpers/useReveal";
@@ -15,7 +16,7 @@ const t = {
     role: "Assistant Professor",
     place: "Faculty of Engineering · Universidad de Concepción",
     heroA: "Generative AI",
-    heroB: "and the future of society",
+    heroB: ["and the ", "future", " of society"],
     heroNote: "Every industrial revolution rearranged who works, who decides, and who is left behind. This one is already under way.",
     aside: "the last revolution was understood a century too late",
     bio: "Assistant Professor at the Faculty of Engineering, Universidad de Concepción, deputy director of its Center for Data and Artificial Intelligence (CDIA), and associate researcher at the Millennium Nucleus MEPOP.",
@@ -26,6 +27,36 @@ const t = {
     ghostLeft: ["work", "inequality", "automation"],
     ghostRight: ["narratives", "agents", "public policy"],
     ghostLine: "Artificial intelligence is the industrial revolution of our time. My work is measuring what it is doing to the society living through it.",
+
+    infoKicker: "AI and society · 01",
+    infoTitle: ["Every industrial revolution rearranged ", "three things", ""],
+    infoLead: "This one has already begun. The question is whether we understand it in time, or a century late like the last one.",
+    infoPose: "Carlos, drawn in line art, pointing at the three ideas",
+    infoNote: "this has already begun",
+    infoStations: [
+      {icon: "reloj", title: "Who works", text: "Which tasks change hands, and how fast."},
+      {icon: "urna", title: "Who decides", text: "How political power and trust in democracy shift."},
+      {icon: "chile-huincha", title: "Who is left behind", text: "Which regions win and which lose when technology concentrates."},
+    ],
+
+    timeKicker: "A history of revolutions · 02",
+    timeTitle: ["Five revolutions, ", "one", " question"],
+    timeLead: "Every general-purpose technology rearranged work, power and territory. The earlier ones were understood late. This one we are watching in real time.",
+    timePose: "Carlos, drawn in line art, thinking",
+    timeNote: "and now?",
+    timeStations: [
+      {icon: "tipo-movil", year: "c. 1450", title: "Printing", text: "Copying no longer needs a scribe."},
+      {icon: "engranajes", year: "c. 1760", title: "Steam", text: "Power stops being human or animal."},
+      {icon: "bombilla", year: "c. 1870", title: "Electricity", text: "The factory reorganises around a cable."},
+      {icon: "tarjeta-perforada", year: "c. 1940", title: "Computing", text: "Calculating stops being a trade."},
+      {icon: "ia-juguete", year: "Today", title: "Generative AI", text: "Writing, coding and reasoning enter the machine."},
+    ],
+
+    vsKicker: "Before / now · 03",
+    vsTitle: ["The machine went from copying to ", "writing", ""],
+    vsLead: "The printing press made copying cheap. Generative AI makes drafting cheap. My columns ask what happens to the person who signs.",
+    vsBefore: {icon: "tipo-movil", year: "c. 1450", title: "Movable type", text: "The same text, a thousand times, without a scribe."},
+    vsAfter: {icon: "ia-juguete", year: "Today", title: "A language model", text: "A new text every time, without an author. Someone still winds it up."},
 
     workLabel: "selected work",
     workA: "Things built",
@@ -139,8 +170,8 @@ const t = {
     role: "Profesor Asistente",
     place: "Facultad de Ingeniería · Universidad de Concepción",
     heroA: "IA generativa",
-    heroB: "y el futuro de la sociedad",
-    heroNote: "Toda revolución industrial reordenó quién trabaja, quién decide y quién queda atrás. Esta ya está ocurriendo.",
+    heroB: ["y el ", "futuro", " de la sociedad"],
+    heroNote: "Toda revolución industrial reordenó quién trabaja, quién decide y quién queda atrás. Esta ya está en marcha.",
     aside: "la revolución anterior se entendió un siglo tarde",
     bio: "Profesor Asistente de la Facultad de Ingeniería de la Universidad de Concepción, subdirector de su Centro de Datos e Inteligencia Artificial (CDIA) e investigador adjunto del Núcleo Milenio MEPOP.",
     email: "Escríbeme",
@@ -149,19 +180,49 @@ const t = {
     ghostWord: "Revolución",
     ghostLeft: ["trabajo", "desigualdad", "automatización"],
     ghostRight: ["narrativas", "agentes", "política pública"],
-    ghostLine: "La inteligencia artificial es la revolución industrial de nuestro tiempo. Mi trabajo es medir qué le está haciendo a la sociedad que la vive.",
+    ghostLine: "La inteligencia artificial es la revolución industrial de nuestro tiempo. Mi trabajo es medir qué le hace a la sociedad que la vive.",
 
-    workLabel: "trabajo seleccionado",
-    workA: "Cosas construidas",
+    infoKicker: "IA y sociedad · 01",
+    infoTitle: ["Cada revolución industrial reordenó ", "tres cosas", ""],
+    infoLead: "Esta ya empezó. La pregunta es si la entendemos a tiempo o, como la anterior, un siglo tarde.",
+    infoPose: "Carlos, dibujado en línea, señala las tres ideas",
+    infoNote: "esto ya empezó",
+    infoStations: [
+      {icon: "reloj", title: "Quién trabaja", text: "Qué tareas cambian de manos y a qué velocidad."},
+      {icon: "urna", title: "Quién decide", text: "Cómo se mueven el poder político y la confianza en la democracia."},
+      {icon: "chile-huincha", title: "Quién queda atrás", text: "Qué regiones ganan y cuáles pierden cuando la tecnología se concentra."},
+    ],
+
+    timeKicker: "Historia de las revoluciones · 02",
+    timeTitle: ["Cinco revoluciones, ", "una misma", " pregunta"],
+    timeLead: "Cada tecnología de propósito general reordenó el trabajo, el poder y el territorio. Las anteriores se entendieron tarde. Esta la estamos viendo en tiempo real.",
+    timePose: "Carlos, dibujado en línea, pensando",
+    timeNote: "¿y ahora?",
+    timeStations: [
+      {icon: "tipo-movil", year: "c. 1450", title: "Imprenta", text: "Copiar un texto ya no requiere copistas."},
+      {icon: "engranajes", year: "c. 1760", title: "Vapor", text: "La fuerza deja de ser humana o animal."},
+      {icon: "bombilla", year: "c. 1870", title: "Electricidad", text: "La fábrica se reorganiza en torno a un cable."},
+      {icon: "tarjeta-perforada", year: "c. 1940", title: "Computación", text: "Calcular deja de ser un oficio."},
+      {icon: "ia-juguete", year: "Hoy", title: "IA generativa", text: "Escribir, programar y razonar entran a la máquina."},
+    ],
+
+    vsKicker: "Antes / ahora · 03",
+    vsTitle: ["La máquina pasó de copiar a ", "escribir", ""],
+    vsLead: "La imprenta abarató copiar. La IA generativa abarata redactar. Mis columnas preguntan qué pasa con quien firma.",
+    vsBefore: {icon: "tipo-movil", year: "c. 1450", title: "Tipos móviles", text: "El mismo texto mil veces, sin copista."},
+    vsAfter: {icon: "ia-juguete", year: "Hoy", title: "Un modelo de lenguaje", text: "Un texto nuevo cada vez, sin autor. Igual alguien le da cuerda."},
+
+    workLabel: "proyectos seleccionados",
+    workA: "Lo que construí",
     workB: "para poblaciones enteras",
     workIntro:
-      "Plataformas de participación, observatorios nacionales de datos e IA aplicada, del estallido social chileno a la elección presidencial francesa. Varias se construyeron para un momento y ya fueron dadas de baja; están aquí como hitos, no como productos vigentes.",
+      "Plataformas de participación, observatorios nacionales de datos e IA aplicada, del estallido social chileno a la elección presidencial francesa. Varias nacieron para un momento preciso y ya no están en línea. Aparecen aquí como hitos.",
 
     writingLabel: "el mostrador",
     writingA: "Escribir para",
     writingB: "la discusión pública",
     writingIntro:
-      "Diecisiete columnas de opinión sobre inteligencia artificial, trabajo, democracia y educación — la investigación, traducida a los términos de un debate que ya está ocurriendo.",
+      "Diecisiete columnas de opinión sobre inteligencia artificial, trabajo, democracia y educación. Llevan la investigación a los términos de un debate que ya está en curso.",
     latest: "más recientes",
     allColumns: "Las 17 columnas",
 
@@ -174,7 +235,7 @@ const t = {
     methodA: "Un equipo de agentes",
     methodB: "en la frontera del conocimiento",
     methodIntro:
-      "Trabajo AI-first. La inteligencia artificial no entra al final a pulir un texto: es el equipo con el que se hace la investigación. Un orquestador descompone la pregunta y agentes especializados la trabajan en paralelo —leen, analizan, se critican y se verifican entre sí— hasta que solo queda lo que resistió. Es trabajar donde el conocimiento se está moviendo: con herramientas que hace dos años no existían, sobre preguntas que nadie ha cerrado todavía.",
+      "Trabajo AI-first. La inteligencia artificial es el equipo con el que hago la investigación, desde la pregunta hasta el borrador. Un orquestador descompone la pregunta y agentes especializados la trabajan en paralelo. Leen, analizan, se critican y se verifican entre sí hasta que solo queda lo que resistió. Así trabajo donde el conocimiento se está moviendo, con herramientas que hace dos años no existían y sobre preguntas que nadie ha cerrado todavía.",
     methodAside: "el criterio sigue siendo humano; la escala ya no",
     methodVerbs: ["orquestar", "delegar", "cuestionar", "verificar", "decidir"],
     methodTeam: {
@@ -193,68 +254,68 @@ const t = {
         "Hipótesis: las ocupaciones más expuestas a la IA crecen menos.",
         "¿Y el ciclo económico? Contrástalo con sectores no expuestos antes de afirmarlo.",
         "Dos cifras no cuadran con su fuente oficial. Quedan marcadas, no corregidas.",
-        "Borrador listo: cada afirmación con su fuente, y cada duda a la vista.",
+        "Borrador listo: cada afirmación con su fuente y cada duda a la vista.",
       ],
       logTitle: "registro de la sesión",
       logNote: "ilustrativo",
-      alt: "Un orquestador al centro de seis agentes especializados —lectura, análisis, crítica, verificación, redacción y criterio humano— que se pasan el trabajo entre sí.",
+      alt: "Un orquestador al centro de seis agentes especializados (lectura, análisis, crítica, verificación, redacción y criterio humano) que se pasan el trabajo entre sí.",
     },
 
     linesLabel: "líneas de investigación",
     linesA: "Las preguntas",
     linesB: "que me ocupan",
     linesIntro:
-      "La inteligencia artificial no es un tema sino un conjunto de presiones sobre cosas que ya importaban: el trabajo, la educación, la discusión pública, y quién puede construir. Estas son las cuatro en las que empujo.",
+      "La inteligencia artificial tensiona cosas que ya importaban: el trabajo, la educación, la discusión pública y quién puede construir. Estas son las cuatro líneas en que trabajo hoy.",
 
     industryLabel: "industria y sector público",
     industryA: "Llevar la IA",
     industryB: "a la mesa",
     industryIntro:
-      "Buena parte del trabajo no es código sino conversación: sentarse con equipos ejecutivos de empresas chilenas e instituciones públicas a definir qué puede hacer realmente la IA generativa por ellos, qué no, y cuánto costaría averiguarlo. Estas sesiones se canalizan por la Facultad de Ingeniería y el CDIA.",
-    industryAside: "la pregunta útil nunca es si funciona, sino dónde paga",
+      "Buena parte del trabajo es conversación. Me siento con equipos ejecutivos de empresas chilenas e instituciones públicas a definir qué puede hacer de verdad la IA generativa por ellos, qué no puede hacer y cuánto costaría averiguarlo. Estas sesiones se hacen a través de la Facultad de Ingeniería y el CDIA.",
+    industryAside: "la pregunta útil es dónde rinde",
 
     recogLabel: "reconocimiento · 2026",
     recogA: "100 Jóvenes Líderes",
     recogB: "Chile 2026",
     recogText:
-      "Elegido entre los 100 Jóvenes Líderes de Chile 2026 por Revista Sábado (El Mercurio) y la Universidad Adolfo Ibáñez, por mi trabajo en inteligencia artificial y por intentar entender su impacto: cómo la IA está reconfigurando el mercado laboral y alimentando movimientos populistas anti-IA, y, antes, una métrica para detectar las propuestas que polarizan a un electorado, publicada en Nature Human Behaviour.",
+      "Revista Sábado (El Mercurio) y la Universidad Adolfo Ibáñez me eligieron entre los 100 Jóvenes Líderes de Chile 2026 por mi trabajo en inteligencia artificial y por intentar entender su impacto. Hoy estudio cómo la IA reconfigura el mercado laboral y alimenta movimientos populistas anti-IA. Antes publiqué en Nature Human Behaviour una métrica para detectar las propuestas que polarizan a un electorado.",
     recogSource: "Revista Sábado, El Mercurio · 28 de noviembre de 2026",
     recogShots: ["La portada del especial", "El perfil: “Descifrando la IA”", "La página completa, Líderes 2026"],
 
     galleryLabel: "archivo",
     galleryA: "Algo de esto",
     galleryB: "en fotografías",
-    galleryNoteTitle: "El archivo todavía es delgado",
+    galleryNoteTitle: "Al archivo todavía le faltan fotos",
     galleryNote:
-      "Diez años de lanzamientos, terreno, salas de clases y congresos, y solo sobrevivió un puñado de fotos. Si tienes fotografías de alguno de estos proyectos, son bienvenidas aquí.",
+      "Son diez años de lanzamientos, trabajo en terreno, clases y congresos, y apenas sobrevivió un puñado de fotos. Si tienes fotografías de alguno de estos proyectos, aquí son bienvenidas.",
     galleryNoteGo: "Enviar una fotografía",
 
     researchLabel: "revisión por pares",
     researchA: "Investigación",
     researchB: "seleccionada",
     researchIntro:
-      "Cómo se dividen las poblaciones durante las elecciones, y cómo se acumulan capacidades científicas y tecnológicas en los territorios.",
+      "Cómo se dividen las poblaciones durante las elecciones y cómo se acumulan capacidades científicas y tecnológicas en los territorios.",
     allResearch: "Lista completa de publicaciones",
 
     teachLabel: "universidad de concepción",
     teachA: "Tres cursos",
     teachB: "en la Facultad de Ingeniería",
     teachIntro:
-      "Dictados con el mismo sesgo que todo lo anterior: métodos avanzados apuntados a problemas concretos.",
+      "Los dicto con el mismo enfoque que todo lo anterior: métodos avanzados al servicio de problemas concretos.",
     allTeaching: "Detalle de los cursos",
 
     newsLabel: "noticias",
-    newsA: "Lo que ando haciendo",
+    newsA: "En qué ando",
     newsB: "y de qué hablo",
     newsIntro:
-      "Entrevistas, charlas, cursos y cosas construidas, tal como las contaron la prensa y la universidad.",
+      "Entrevistas, charlas, cursos y proyectos, tal como los contaron la prensa y la universidad.",
     newsMore: "Ver todo",
     newsLess: "Ver menos",
 
     ctaA: "¿Trabajas en algo",
     ctaB: "que valga la pena medir?",
     ctaText:
-      "IA aplicada con industria o sector público, colaboraciones de investigación, o estudiantes buscando tema de tesis.",
+      "IA aplicada con la industria o el sector público, colaboraciones de investigación o estudiantes que buscan tema de tesis.",
     ctaGo: "cnavarretel@udec.cl",
     archived: "Archivado",
     live: "En línea",
@@ -347,7 +408,7 @@ const work = {
       years: "2026",
       title: "PuroChile",
       meta: "Un protocolo de conciliación para agentes de IA",
-      text: "Un agente de IA puede leer cualquier número de fuentes en segundos; lo que no sabe hacer solo es conciliarlas. PuroChile es un conjunto de reglas que ningún paso se salta: cada cifra se reconstruye desde sus partes, se contrasta con lo que publicó la fuente oficial y se declara la diferencia cuando no cuadra. Lo desarrolla el CDIA, y los datos públicos de Chile son su primera prueba.",
+      text: "Un agente de IA puede leer cualquier cantidad de fuentes en segundos. Lo que no logra por sí solo es conciliarlas. PuroChile es un conjunto de reglas que ningún paso puede saltarse: cada cifra se reconstruye desde sus partes, se contrasta con lo que publicó la fuente oficial y, si no cuadra, se declara la diferencia. Se desarrolla en el CDIA y su primera prueba son los datos públicos de Chile.",
       facts: [
         "País, 16 regiones, 56 provincias, 346 comunas",
         "Censo 2024 · Casen · SII · DEIS · Mineduc",
@@ -364,7 +425,7 @@ const work = {
       years: "2017 — 2021",
       title: "DataChile",
       meta: "Observatorio nacional de datos abiertos",
-      text: "Colaborador central del observatorio de datos abiertos insignia de Chile: perfiles económicos, demográficos y de complejidad para cada comuna del país, explorados por millones de personas.",
+      text: "Colaborador central del principal observatorio de datos abiertos de Chile: perfiles económicos, demográficos y de complejidad de cada comuna, consultados por millones de personas.",
       state: "archived",
       fill: "",
     },
@@ -373,7 +434,7 @@ const work = {
       years: "2022",
       title: "MonProgramme 2022",
       meta: "Elección presidencial francesa",
-      text: "Los ciudadanos armaron su propio programa de gobierno con más de cien propuestas de los candidatos. Los datos de participación se convirtieron en el paper de Nature Human Behaviour sobre divisividad política.",
+      text: "Los ciudadanos armaron su propio programa de gobierno con más de cien propuestas de los candidatos. Los datos de participación dieron origen al artículo de Nature Human Behaviour sobre divisividad política.",
       state: "archived",
       fill: "mile--mist",
     },
@@ -382,7 +443,7 @@ const work = {
       years: "2019",
       title: "Chilecracia",
       meta: "Estallido social chileno",
-      text: "Plataforma de comparaciones pareadas que midió las prioridades ciudadanas durante el estallido de 2019 — el desacuerdo cuantificado mientras todavía ocurría.",
+      text: "Plataforma de comparaciones pareadas que midió las prioridades ciudadanas durante el estallido de 2019. Cuantificó el desacuerdo mientras todavía ocurría.",
       state: "archived",
       fill: "",
     },
@@ -391,7 +452,7 @@ const work = {
       years: "2021",
       title: "Asuprioriza",
       meta: "Asunción, Paraguay",
-      text: "Construida con ARCA Latam y ABC Digital para encontrar en qué están realmente de acuerdo los habitantes de Asunción.",
+      text: "Construida con ARCA Latam y ABC Digital para encontrar los acuerdos reales entre los habitantes de Asunción.",
       state: "archived",
       fill: "mile--mist",
     },
@@ -400,7 +461,7 @@ const work = {
       years: "2021",
       title: "Constitutín",
       meta: "Proceso constituyente chileno",
-      text: "Una herramienta lúdica que enseñó más de veinte temas constitucionales al público durante el proceso constituyente chileno.",
+      text: "Una herramienta lúdica que explicó al público más de veinte temas constitucionales durante el proceso constituyente.",
       state: "archived",
       fill: "",
     },
@@ -409,7 +470,7 @@ const work = {
       years: "vigente",
       title: "AI World",
       meta: "Mapa global de capacidades en IA",
-      text: "Mapeo de las capacidades mundiales en inteligencia artificial: quién puede construir qué, y dónde.",
+      text: "Un mapa de las capacidades de inteligencia artificial en el mundo: quién puede construir qué y dónde.",
       state: "live",
       url: "https://aiworld.eu",
       host: "aiworld.eu",
@@ -451,19 +512,19 @@ const researchLines = {
     {
       n: "01",
       title: "Trabajo y mercado laboral",
-      text: "Qué destruye la IA generativa, qué crea, y si esa diferencia aparece en los datos chilenos antes que en la política chilena.",
+      text: "Qué destruye la IA generativa, qué crea y si esa diferencia se ve en los datos de Chile antes que en su política.",
       fill: "",
     },
     {
       n: "02",
       title: "Narrativas y la historia del miedo",
-      text: "Cada ola de automatización produjo el mismo argumento. Leer los debates de la Revolución Industrial junto a los de hoy es la forma de distinguir lo que es realmente nuevo de lo que solo lo parece.",
+      text: "Cada ola de automatización trajo el mismo argumento. Leer los debates de la Revolución Industrial junto a los de hoy permite separar lo realmente nuevo de lo que solo parece nuevo.",
       fill: "mile--mist",
     },
     {
       n: "03",
       title: "Máquinas que escriben y juzgan",
-      text: "Qué prefieren los modelos cuando rankean, deciden y moralizan — y cuánto distinguimos todavía su escritura de la nuestra.",
+      text: "Qué prefieren los modelos cuando jerarquizan, deciden y moralizan. Y qué tan bien distinguimos todavía su escritura de la nuestra.",
       fill: "mile--block",
     },
     {
@@ -516,35 +577,48 @@ const trajectory = {
       era: "Datos",
       years: "2016 — 2018",
       items: [
-        {year: "2016", title: "Ingeniería Civil Industrial, UdeC", text: "Una tesis con Pablo Catalán sobre la evolución del cluster space mundial entre 1988 y 2014 — la primera versión de una pregunta que todavía se hace. Sigue investigando en el Centro de Estudios de Sistemas de Innovación (CIS2).", fill: ""},
-        {year: "2017", title: "DataChile", text: "Sale a la luz el observatorio de datos abiertos de Chile: perfiles económicos, demográficos y de complejidad para cada comuna. Le siguen otras plataformas nacionales de datos, entre ellas una para el Gobierno de Estonia.", fill: "mist"},
+        {year: "2016", title: "Ingeniería Civil Industrial, UdeC", text: "Hace su tesis con Pablo Catalán sobre la evolución del cluster space mundial entre 1988 y 2014. Es la primera versión de una pregunta que todavía lo ocupa. Luego investiga en el Centro de Estudios de Sistemas de Innovación (CIS2).", fill: ""},
+        {year: "2017", title: "DataChile", text: "Debuta el observatorio de datos abiertos de Chile: perfiles económicos, demográficos y de complejidad para cada comuna. Le siguen otras plataformas nacionales de datos, entre ellas una para el Gobierno de Estonia.", fill: "mist"},
       ],
     },
     {
       era: "Democracia digital",
       years: "2019 — 2023",
       items: [
-        {year: "2019", title: "Chilecracia · Utrecht", text: "Una plataforma que midió prioridades ciudadanas en vivo durante el estallido social, y una estadía de investigación en Utrecht University.", fill: ""},
-        {year: "2020", title: "Doctorado en ANITI, Toulouse", text: "Comienza el doctorado en el Artificial and Natural Intelligence Toulouse Institute, sobre cómo la IA puede mejorar la gobernanza local y global: democracia digital y aumentada.", fill: "mist"},
+        {year: "2019", title: "Chilecracia · Utrecht", text: "Una plataforma que midió prioridades ciudadanas en vivo durante el estallido social y una estadía de investigación en Utrecht University.", fill: ""},
+        {year: "2020", title: "Doctorado en ANITI, Toulouse", text: "Comienza su doctorado en el Artificial and Natural Intelligence Toulouse Institute, sobre cómo la IA puede mejorar la gobernanza local y global: democracia digital y aumentada.", fill: "mist"},
         {year: "2021", title: "Asuprioriza · Constitutín", text: "Herramientas de participación para Asunción, Paraguay, y para el proceso constituyente chileno.", fill: ""},
-        {year: "2022", title: "MonProgramme · Research Policy", text: "Una plataforma de participación para la elección francesa, y el estudio del cross-space ciencia–tecnología — hoy su paper más citado.", fill: "mist"},
-        {year: "2023", title: "Doctorado Toulouse · Nature", text: "Doctorado en Informática. El estudio a escala poblacional sobre divisividad política en Francia y Brasil aparece en Nature Human Behaviour.", fill: ""},
+        {year: "2022", title: "MonProgramme · Research Policy", text: "Una plataforma de participación para la elección francesa, y el estudio del cross-space ciencia–tecnología, hoy su artículo más citado.", fill: "mist"},
+        {year: "2023", title: "Doctorado Toulouse · Nature", text: "Doctorado en Informática. Nature Human Behaviour publica su estudio a escala poblacional sobre divisividad política en Francia y Brasil.", fill: ""},
       ],
     },
     {
       era: "Inteligencia artificial",
       years: "2024 — hoy",
       items: [
-        {year: "2024", title: "Facultad de Ingeniería, UdeC", text: "Se integra a la Universidad de Concepción como Profesor Asistente, dictando Visualización de Datos y Estadística Multivariada.", fill: "mist"},
-        {year: "2025", title: "IA Generativa · MEPOP", text: "Diseña y lanza el curso de Inteligencia Artificial Generativa, se suma al Núcleo Milenio MEPOP y recibe una distinción docente de la Facultad.", fill: ""},
+        {year: "2024", title: "Facultad de Ingeniería, UdeC", text: "Se integra a la Universidad de Concepción como Profesor Asistente. Dicta Data Visualization y Estadística Multivariada.", fill: "mist"},
+        {year: "2025", title: "IA generativa · MEPOP", text: "Diseña y lanza el curso Generative Artificial Intelligence, se suma como investigador adjunto al Núcleo Milenio MEPOP y recibe una distinción docente de la Facultad.", fill: ""},
         {year: "2026", title: "Subdirector CDIA", text: "Asume como subdirector del Centro de Datos e Inteligencia Artificial de la Facultad de Ingeniería.", fill: "mist"},
         {year: "2026", title: "PuroChile", text: "Un protocolo para que agentes de IA concilien cada cifra con su fuente oficial, probado sobre los datos públicos de Chile.", fill: ""},
-        {year: "2026", title: "100 Jóvenes Líderes, Chile", text: "Elegido entre los 100 Jóvenes Líderes de Chile 2026 por Revista Sábado y la Universidad Adolfo Ibáñez, por su trabajo en IA y por entender su impacto.", fill: "mist"},
-        {year: "2026", title: "Voz pública", text: "Diecisiete columnas en El Mostrador sobre IA, trabajo, educación y democracia — la investigación discutida donde importa.", fill: "block"},
+        {year: "2026", title: "100 Jóvenes Líderes, Chile", text: "Elegido entre los 100 Jóvenes Líderes de Chile 2026 por Revista Sábado y la Universidad Adolfo Ibáñez, por su trabajo en IA y su esfuerzo por entender su impacto.", fill: "mist"},
+        {year: "2026", title: "Voz pública", text: "Diecisiete columnas en El Mostrador sobre IA, trabajo, educación y democracia. La investigación, discutida donde importa.", fill: "block"},
       ],
     },
   ],
 };
+
+// Each project and research line carries its object from the Línea ilustrada
+// library: the object argues the topic rather than decorating it.
+const WORK_ICONS = {
+  PuroChile: "frasco-datos",
+  DataChile: "chile-huincha",
+  "MonProgramme 2022": "urna",
+  Chilecracia: "iman",
+  Asuprioriza: "megafono",
+  "Constitutín": "antorcha",
+  "AI World": "bombilla",
+};
+const LINE_ICONS = {"01": "engranajes", "02": "libro-antiguo", "03": "tipo-movil", "04": "ia-juguete"};
 
 const selectedPubs = [
   {
@@ -574,9 +648,9 @@ const teaching = {
     {idx: "03", title: "Multivariate Statistical Analysis", when: "Fall 2025, 2026", text: "Regression, PCA and clustering, applied end to end on real industrial-engineering data rather than clean textbook sets.", topics: ["regression", "PCA", "clustering", "inference"]},
   ],
   es: [
-    {idx: "01", title: "Inteligencia Artificial Generativa", when: "Primavera 2025, 2026", text: "Fundamentos y aplicaciones de modelos generativos, hasta lo que cuesta poner uno frente a usuarios reales sin que se caiga.", topics: ["transformers", "fine-tuning", "retrieval", "evaluación"]},
-    {idx: "02", title: "Visualización de Datos", when: "Otoño 2024 — 2026", text: "Comunicación visual desde los principios, hasta el único gráfico que tiene que cambiar una decisión.", topics: ["codificación", "percepción", "interacción", "dashboards"]},
-    {idx: "03", title: "Análisis Estadístico Multivariado", when: "Otoño 2025, 2026", text: "Regresión, PCA y clustering, aplicados de principio a fin sobre datos reales de ingeniería industrial y no sobre conjuntos limpios de manual.", topics: ["regresión", "PCA", "clustering", "inferencia"]},
+    {idx: "01", title: "Generative Artificial Intelligence", when: "Primavera 2025, 2026", text: "Fundamentos y aplicaciones de los modelos generativos, hasta lo que exige poner uno frente a usuarios reales sin que falle.", topics: ["transformers", "fine-tuning", "retrieval", "evaluación"]},
+    {idx: "02", title: "Data Visualization", when: "Otoño 2024 — 2026", text: "Comunicación visual desde los primeros principios hasta el gráfico que debe cambiar una decisión.", topics: ["codificación", "percepción", "interacción", "dashboards"]},
+    {idx: "03", title: "Análisis Estadístico Multivariado", when: "Otoño 2025, 2026", text: "Regresión, PCA y clustering de principio a fin, con datos reales de ingeniería industrial en vez de los conjuntos limpios de los manuales.", topics: ["regresión", "PCA", "clustering", "inferencia"]},
   ],
 };
 
@@ -638,7 +712,9 @@ function IndexPage() {
               <h1 className="t-name">
                 {c.heroA}
                 <br />
-                {c.heroB}
+                {c.heroB[0]}
+                <em>{c.heroB[1]}</em>
+                {c.heroB[2]}
               </h1>
               <p className="t-small" style={{marginTop: "1.1rem", maxWidth: "42ch", marginInline: "auto"}}>
                 {c.heroNote}
@@ -666,7 +742,9 @@ function IndexPage() {
           <div className="hero__figure">
             <img src="/carlos-navarrete.jpg" alt="Carlos Navarrete" width="1200" height="1200" loading="eager" />
             <div className="hero__figlinks">
-              <a href="#lines" className="hero__figlink">{language === "es" ? "Investigación" : "Research"}</a>
+              <a href="#revolucion" className="hero__figlink">{language === "es" ? "Revolución" : "Revolution"}</a>
+              <a href="#historia" className="hero__figlink">{language === "es" ? "Historia" : "History"}</a>
+              <a href="#lines" className="hero__figlink">{language === "es" ? "Preguntas" : "Questions"}</a>
               <a href="#method" className="hero__figlink">AI-first</a>
               <a href="#recognition" className="hero__figlink">{language === "es" ? "Líderes 2026" : "Leaders 2026"}</a>
               <a href="#work" className="hero__figlink">{language === "es" ? "Proyectos" : "Work"}</a>
@@ -699,6 +777,21 @@ function IndexPage() {
             <div className="tagrow" style={{justifyContent: "center"}}>
               {[...c.ghostLeft, ...c.ghostRight].map((w) => <span key={w}>{w}</span>)}
             </div>
+          </div>
+        </section>
+
+        {/* ── Infografía: three things every revolution rearranged ──────── */}
+        <section id="revolucion" className="section band-soft" style={{scrollMarginTop: "5rem"}}>
+          <div className="wrap reveal">
+            <Infografia
+              kicker={c.infoKicker}
+              title={c.infoTitle}
+              lead={c.infoLead}
+              poseAlt={c.infoPose}
+              note={c.infoNote}
+              stations={c.infoStations}
+              firma="carlosnavarrete.cl"
+            />
           </div>
         </section>
 
@@ -740,6 +833,7 @@ function IndexPage() {
               {work[language].map((p) => {
                 const body = (
                   <>
+                    <Ilus name={WORK_ICONS[p.title]} className="mile__ilus" />
                     <div className="mile__num">{p.n}</div>
                     <div className="mile__year">{p.years}</div>
                     <h3 className="mile__title">{p.title}</h3>
@@ -788,8 +882,19 @@ function IndexPage() {
 
         {/* ── Writing ────────────────────────────────────────────────────── */}
         <section id="writing" className="section" style={{scrollMarginTop: "5rem"}}>
+          <div className="wrap reveal" style={{marginBottom: "clamp(3rem, 7vw, 5rem)"}}>
+            <AntesAhora
+              kicker={c.vsKicker}
+              title={c.vsTitle}
+              lead={c.vsLead}
+              before={c.vsBefore}
+              after={c.vsAfter}
+              firma="carlosnavarrete.cl"
+            />
+          </div>
           <div className="wrap wrap--narrow">
             <div className="reveal">
+              <div className="ilus-head"><Ilus name="columna" /></div>
               <Head2 label={c.writingLabel} a={c.writingA} b={c.writingB} />
               <p className="t-body" style={{maxWidth: "62ch", margin: "0 auto 2.5rem", textAlign: "center"}}>
                 {c.writingIntro}
@@ -872,6 +977,21 @@ function IndexPage() {
           </div>
         </section>
 
+        {/* ── Línea de tiempo: five revolutions ──────────────────────────── */}
+        <section id="historia" className="section" style={{scrollMarginTop: "5rem"}}>
+          <div className="wrap reveal">
+            <LineaDeTiempo
+              kicker={c.timeKicker}
+              title={c.timeTitle}
+              lead={c.timeLead}
+              poseAlt={c.timePose}
+              note={c.timeNote}
+              stations={c.timeStations}
+              firma="carlosnavarrete.cl"
+            />
+          </div>
+        </section>
+
         {/* ── Research lines ─────────────────────────────────────────────── */}
         <section id="lines" className="section band-soft" style={{scrollMarginTop: "5rem"}}>
           <div className="wrap">
@@ -882,12 +1002,10 @@ function IndexPage() {
               </p>
             </div>
 
-            <div
-              className="miles reveal"
-              style={{gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))"}}
-            >
+            <div className="miles miles--four reveal">
               {researchLines[language].map((line) => (
                 <div className={`mile ${line.fill}`.trim()} key={line.n}>
+                  <Ilus name={LINE_ICONS[line.n]} className="mile__ilus" />
                   <div className="mile__num">{line.n}</div>
                   <h3 className="mile__title">{line.title}</h3>
                   <p className="mile__text" style={{marginTop: "0.5rem", marginBottom: 0}}>
@@ -938,6 +1056,7 @@ function IndexPage() {
         <section id="industry" className="section" style={{scrollMarginTop: "5rem"}}>
           <div className="wrap wrap--narrow">
             <div className="reveal">
+              <div className="ilus-head"><Ilus name="cuadro-curva-s" /></div>
               <Head2 label={c.industryLabel} a={c.industryA} b={c.industryB} />
               <p className="t-body" style={{maxWidth: "64ch", margin: "0 auto", textAlign: "center"}}>
                 {c.industryIntro}
@@ -1007,6 +1126,7 @@ function IndexPage() {
         <section className="section">
           <div className="wrap wrap--narrow">
             <div className="reveal">
+              <div className="ilus-head"><Ilus name="frasco-datos" /></div>
               <Head2 label={c.researchLabel} a={c.researchA} b={c.researchB} />
               <p className="t-body" style={{maxWidth: "60ch", margin: "0 auto 2.5rem", textAlign: "center"}}>
                 {c.researchIntro}
@@ -1035,6 +1155,7 @@ function IndexPage() {
         <section className="section band-soft">
           <div className="wrap wrap--narrow">
             <div className="reveal">
+              <div className="ilus-head"><Ilus name="pizarra" /></div>
               <Head2 label={c.teachLabel} a={c.teachA} b={c.teachB} />
               <p className="t-body" style={{maxWidth: "58ch", margin: "0 auto 1.5rem", textAlign: "center"}}>
                 {c.teachIntro}
@@ -1071,6 +1192,7 @@ function IndexPage() {
         <section id="news" className="section" style={{scrollMarginTop: "5rem"}}>
           <div className="wrap wrap--narrow">
             <div className="reveal">
+              <div className="ilus-head"><Ilus name="megafono" /></div>
               <Head2 label={c.newsLabel} a={c.newsA} b={c.newsB} />
               <p className="t-body" style={{maxWidth: "58ch", margin: "0 auto 2.5rem", textAlign: "center"}}>
                 {c.newsIntro}
@@ -1124,9 +1246,13 @@ function IndexPage() {
                 borderRadius: "22px",
               }}
             >
+              <div className="cta__stage">
+                <span className="lt-isla" aria-hidden="true" />
+                <Ilus name="carlos-casual-stand" className="cta__carlos" />
+              </div>
               <h2 className="t-head t-head--tight">
                 {c.ctaA}
-                <span style={{display: "block"}}>{c.ctaB}</span>
+                <span className="t-head__b" style={{paddingLeft: 0}}>{c.ctaB}</span>
               </h2>
               <p className="t-body" style={{maxWidth: "50ch", margin: "1.25rem auto 1.9rem"}}>
                 {c.ctaText}

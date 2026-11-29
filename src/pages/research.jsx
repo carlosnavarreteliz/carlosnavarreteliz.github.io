@@ -24,11 +24,11 @@ const t = {
   },
   es: {
     kicker: "Ciencia social computacional",
-    titleA: "Investigación",
-    titleB: "publicada",
+    titleA: "Publicaciones",
+    titleB: "seleccionadas",
     lede:
-      "Cómo se dividen las poblaciones durante las elecciones, y cómo se acumulan capacidades científicas y tecnológicas en los territorios. Métodos de ciencia de datos, preguntas de ciencia política y geografía económica.",
-    scholarLine: "siempre al día en",
+      "Estudio cómo se divide la población durante una elección y cómo los territorios acumulan capacidades científicas y tecnológicas. Uso métodos de la ciencia de datos para responder preguntas de la ciencia política y la geografía económica.",
+    scholarLine: "la lista actualizada está en",
     citations: "citas",
     citation: "cita",
     preprint: "Preprint",

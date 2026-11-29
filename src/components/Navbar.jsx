@@ -3,22 +3,22 @@ import Logo from "./Logo";
 
 const navLabels = {
   en: [
+    {href: "/#revolucion", label: "Revolution"},
     {href: "/#lines", label: "Research"},
     {href: "/#method", label: "Method"},
     {href: "/#work", label: "Work"},
     {href: "/#writing", label: "Writing"},
     {href: "/#trajectory", label: "Trajectory"},
-    {href: "/#archive", label: "Archive"},
     {href: "/research/", label: "Publications"},
     {href: "/courses/", label: "Teaching"},
   ],
   es: [
+    {href: "/#revolucion", label: "Revolución"},
     {href: "/#lines", label: "Investigación"},
     {href: "/#method", label: "Método"},
     {href: "/#work", label: "Proyectos"},
     {href: "/#writing", label: "Columnas"},
     {href: "/#trajectory", label: "Trayectoria"},
-    {href: "/#archive", label: "Archivo"},
     {href: "/research/", label: "Publicaciones"},
     {href: "/courses/", label: "Docencia"},
   ],

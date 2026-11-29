@@ -23,9 +23,9 @@ const t = {
     kicker: "error 404",
     titleA: "Esta página",
     titleB: "no existe",
-    text: "El enlace puede estar desactualizado, o la página puede haberse movido. Todo lo que hay en este sitio se alcanza desde el inicio.",
+    text: "Puede que el enlace esté desactualizado o que la página se haya movido. Desde el inicio se llega a todo el sitio.",
     home: "Volver al inicio",
-    elsewhere: "o ir directamente a",
+    elsewhere: "o ve directo a",
     links: [
       {href: "/op-ed/", label: "Columnas"},
       {href: "/research/", label: "Investigación"},

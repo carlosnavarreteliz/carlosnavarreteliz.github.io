@@ -31,14 +31,14 @@ export const gallery = [
     span: "wide",
     year: "2026",
     en: {caption: "Presenting the Minors platform to the Office of Teaching", place: "Concepción"},
-    es: {caption: "Presentando la plataforma de Minors a la Dirección de Docencia", place: "Concepción"},
+    es: {caption: "Presentación de la plataforma de Minors ante la Dirección de Docencia", place: "Concepción"},
   },
   {
     src: "/gallery/panel-complejidad-2025.jpg",
     span: "wide",
     year: "2025",
     en: {caption: "Panel at the launch of Jeannette von Wolfersdorff's book", place: "Facultad de Ingeniería UdeC"},
-    es: {caption: "Panel en la presentación del libro de Jeannette von Wolfersdorff", place: "Facultad de Ingeniería UdeC"},
+    es: {caption: "Panel en el lanzamiento del libro de Jeannette von Wolfersdorff", place: "Facultad de Ingeniería UdeC"},
   },
   {
     src: "/gallery/linguistica-2025.jpg",
@@ -59,7 +59,7 @@ export const gallery = [
     span: "single",
     year: "2026",
     en: {caption: "AI and scientific publishing", place: "Facultad de Ingeniería UdeC"},
-    es: {caption: "IA y publicaciones científicas", place: "Facultad de Ingeniería UdeC"},
+    es: {caption: "IA y publicación científica", place: "Facultad de Ingeniería UdeC"},
   },
   {
     src: "/gallery/utrecht.jpg",
