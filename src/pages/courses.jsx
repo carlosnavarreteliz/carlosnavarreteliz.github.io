@@ -148,8 +148,12 @@ export default function Courses() {
 
 export const Head = () => (
   <Seo
-    title="Teaching"
-    description="Courses taught by Carlos Navarrete at the Faculty of Engineering, Universidad de Concepción: Generative Artificial Intelligence, Data Visualization and Multivariate Statistical Analysis."
+    title="Courses: Generative AI, Data Visualization"
+    description="Carlos Navarrete's courses at Universidad de Concepción: Generative AI, Data Visualization and Multivariate Statistics. No new thesis students until 2028-1."
     pathname="/courses/"
+    breadcrumb="Teaching"
+    page={{
+      keywords: courses.en.map((course) => course.title).join(", "),
+    }}
   />
 );

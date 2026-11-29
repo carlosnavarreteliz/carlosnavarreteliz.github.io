@@ -1,7 +1,7 @@
 import React from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import {Seo} from "../components/Seo";
+import {Seo, PERSON_ID} from "../components/Seo";
 import {useLanguage} from "../helpers/useLanguage";
 import {useReveal} from "../helpers/useReveal";
 
@@ -236,8 +236,40 @@ export default ResearchPage;
 
 export const Head = () => (
   <Seo
-    title="Research"
-    description="Publications by Carlos Navarrete on computational social science, electoral divisiveness, political polarization, economic geography and innovation metrics — including Nature Human Behaviour, Research Policy, Scientometrics and Global Environmental Change."
+    title="Publications: Polarization and Innovation"
+    description="Carlos Navarrete's publications on electoral divisiveness, polarization and the geography of innovation, in Nature Human Behaviour, Research Policy and more."
     pathname="/research/"
+    pageType="CollectionPage"
+    breadcrumb="Research"
+    page={{
+      mainEntity: {
+        "@type": "ItemList",
+        name: "Selected publications by Carlos Navarrete",
+        itemListOrder: "https://schema.org/ItemListOrderDescending",
+        numberOfItems: publications.reduce((n, group) => n + group.papers.length, 0),
+        itemListElement: publications
+          .flatMap((group) => group.papers.map((paper) => ({...paper, year: group.year})))
+          .map((paper, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            item: {
+              "@type": paper.kind === "thesis" ? "Thesis" : "ScholarlyArticle",
+              name: paper.title,
+              headline: paper.title.slice(0, 110),
+              datePublished: String(paper.year),
+              url: paper.url,
+              ...(paper.kind === "thesis"
+                ? {
+                  inSupportOf: "PhD",
+                  author: {"@id": PERSON_ID},
+                  sourceOrganization: {"@type": "CollegeOrUniversity", name: paper.journal},
+                }
+                : paper.kind === "preprint"
+                  ? {identifier: paper.journal, creativeWorkStatus: "Preprint"}
+                  : {isPartOf: {"@type": "Periodical", name: paper.journal}}),
+            },
+          })),
+      },
+    }}
   />
 );

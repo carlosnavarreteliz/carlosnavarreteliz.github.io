@@ -628,8 +628,10 @@ export default function About() {
 
 export const Head = () => (
   <Seo
-    title="About"
-    description="Career, AI-first method, industry work and photographic archive of Carlos Navarrete, Assistant Professor at the Faculty of Engineering, Universidad de Concepción."
+    title="About: Career, Method and Archive"
+    description="Career, research lines and AI-first method of Carlos Navarrete, Assistant Professor at Universidad de Concepción and one of Chile's 100 Young Leaders 2026."
     pathname="/about/"
+    pageType="AboutPage"
+    breadcrumb="About"
   />
 );

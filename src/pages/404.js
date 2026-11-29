@@ -79,7 +79,5 @@ const NotFoundPage = () => {
 export default NotFoundPage;
 
 export const Head = () => (
-  <Seo title="404" pathname="/404/">
-    <meta name="robots" content="noindex, follow" />
-  </Seo>
+  <Seo title="Page not found" description="This page does not exist on carlosnavarrete.cl." pathname="/404/" noindex />
 );

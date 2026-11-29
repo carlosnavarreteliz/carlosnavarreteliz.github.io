@@ -15,47 +15,42 @@ const t = {
     place: "Faculty of Engineering · Universidad de Concepción",
     heroA: "Generative AI",
     heroB: ["and the ", "future", " of society"],
-    heroNote: "Every industrial revolution rearranged who works, who decides, and who is left behind. This one is already under way.",
-    aside: "the last revolution was understood a century too late",
+    heroNote: "Every industrial revolution changed who works, who decides and who is left behind. This one is under way.",
     bio: "Assistant Professor at the Faculty of Engineering, Universidad de Concepción, deputy director of its Center for Data and Artificial Intelligence (CDIA), and associate researcher at the Millennium Nucleus MEPOP.",
     email: "Write to me",
     scholar: "Google Scholar",
 
     ghostWord: "Revolution",
-    ghostLeft: ["work", "inequality", "automation"],
-    ghostRight: ["narratives", "agents", "public policy"],
-    ghostLine: "Artificial intelligence is the industrial revolution of our time. My work is measuring what it is doing to the society living through it.",
+    ghostLine: "AI is the industrial revolution of our time. I measure what it does to society.",
 
-    infoKicker: "AI and society · 01",
+    infoKicker: "AI and society",
     infoTitle: ["Every industrial revolution rearranged ", "three things", ""],
-    infoLead: "This one has already begun. The question is whether we understand it in time, or a century late like the last one.",
+    infoLead: "This one has begun. The question is whether we understand it in time.",
     infoPose: "Carlos, drawn in line art, pointing at the three ideas",
-    infoNote: "this has already begun",
     infoStations: [
       {icon: "reloj", title: "Who works", text: "Which tasks change hands, and how fast."},
       {icon: "urna", title: "Who decides", text: "How political power and trust in democracy shift."},
       {icon: "chile-huincha", title: "Who is left behind", text: "Which regions win and which lose when technology concentrates."},
     ],
 
-    workLabel: "selected work",
-    workA: "Things built",
+    workLabel: "projects",
+    workA: "Built with teams",
     workB: "for whole populations",
     workIntro:
-      "Participation platforms, national data observatories and applied AI, from the Chilean social outbreak to the French presidential election. Several were built for a moment and have since been retired; they are listed here as milestones, not as live products.",
+      "Platforms we built together, from the Chilean social outbreak to the French presidential election. Several are no longer online.",
 
     writingLabel: "el mostrador",
     writingA: "Writing for",
     writingB: "the public argument",
     writingIntro:
-      "Seventeen opinion columns on artificial intelligence, work, democracy and education — the research, translated into the terms of a debate already under way.",
-    latest: "most recent",
+      "Seventeen columns on AI, work, democracy and education.",
     allColumns: "All 17 columns",
 
     newsLabel: "news",
     newsA: "What I have been doing",
     newsB: "and what I talk about",
     newsIntro:
-      "Interviews, talks, courses and things built, as the press and the university reported them.",
+      "Interviews, talks and projects in the press.",
     newsMore: "Show everything",
     workMore: "All projects",
     newsLess: "Show less",
@@ -63,7 +58,7 @@ const t = {
     ctaA: "Working on something",
     ctaB: "worth measuring?",
     ctaText:
-      "Applied AI with industry or the public sector, and research collaborations. I am not taking new thesis students until the 2028-1 semester.",
+      "Applied AI with industry or the public sector, and research collaborations. Not taking new thesis students until 2028-1.",
     ctaGo: "cnavarretel@udec.cl",
     archived: "Archived",
     live: "Live",
@@ -73,47 +68,42 @@ const t = {
     place: "Facultad de Ingeniería · Universidad de Concepción",
     heroA: "IA generativa",
     heroB: ["y el ", "futuro", " de la sociedad"],
-    heroNote: "Toda revolución industrial reordenó quién trabaja, quién decide y quién queda atrás. Esta ya está en marcha.",
-    aside: "la revolución anterior se entendió un siglo tarde",
+    heroNote: "Toda revolución industrial cambió quién trabaja, quién decide y quién queda atrás. Esta ya empezó.",
     bio: "Profesor Asistente de la Facultad de Ingeniería de la Universidad de Concepción, subdirector de su Centro de Datos e Inteligencia Artificial (CDIA) e investigador adjunto del Núcleo Milenio MEPOP.",
     email: "Escríbeme",
     scholar: "Google Scholar",
 
     ghostWord: "Revolución",
-    ghostLeft: ["trabajo", "desigualdad", "automatización"],
-    ghostRight: ["narrativas", "agentes", "política pública"],
-    ghostLine: "La inteligencia artificial es la revolución industrial de nuestro tiempo. Mi trabajo es medir qué le hace a la sociedad que la vive.",
+    ghostLine: "La IA es la revolución industrial de nuestro tiempo. Mido qué le hace a la sociedad.",
 
-    infoKicker: "IA y sociedad · 01",
+    infoKicker: "IA y sociedad",
     infoTitle: ["Cada revolución industrial reordenó ", "tres cosas", ""],
-    infoLead: "Esta ya empezó. La pregunta es si la entendemos a tiempo o, como la anterior, un siglo tarde.",
+    infoLead: "Esta ya empezó. La pregunta es si la entendemos a tiempo.",
     infoPose: "Carlos, dibujado en línea, señala las tres ideas",
-    infoNote: "esto ya empezó",
     infoStations: [
       {icon: "reloj", title: "Quién trabaja", text: "Qué tareas cambian de manos y a qué velocidad."},
       {icon: "urna", title: "Quién decide", text: "Cómo se mueven el poder político y la confianza en la democracia."},
       {icon: "chile-huincha", title: "Quién queda atrás", text: "Qué regiones ganan y cuáles pierden cuando la tecnología se concentra."},
     ],
 
-    workLabel: "proyectos seleccionados",
-    workA: "Lo que construí",
+    workLabel: "proyectos",
+    workA: "Hechos en equipo",
     workB: "para poblaciones enteras",
     workIntro:
-      "Plataformas de participación, observatorios nacionales de datos e IA aplicada, del estallido social chileno a la elección presidencial francesa. Varias nacieron para un momento preciso y ya no están en línea. Aparecen aquí como hitos.",
+      "Plataformas que hicimos en equipo, del estallido social a la elección presidencial francesa. Varias ya no están en línea.",
 
     writingLabel: "el mostrador",
     writingA: "Escribir para",
     writingB: "la discusión pública",
     writingIntro:
-      "Diecisiete columnas de opinión sobre inteligencia artificial, trabajo, democracia y educación. Llevan la investigación a los términos de un debate que ya está en curso.",
-    latest: "más recientes",
+      "Diecisiete columnas sobre IA, trabajo, democracia y educación.",
     allColumns: "Las 17 columnas",
 
     newsLabel: "noticias",
     newsA: "En qué ando",
     newsB: "y de qué hablo",
     newsIntro:
-      "Entrevistas, charlas, cursos y proyectos, tal como los contaron la prensa y la universidad.",
+      "Entrevistas, charlas y proyectos en la prensa.",
     newsMore: "Ver todo",
     workMore: "Todos los proyectos",
     newsLess: "Ver menos",
@@ -121,7 +111,7 @@ const t = {
     ctaA: "¿Trabajas en algo",
     ctaB: "que valga la pena medir?",
     ctaText:
-      "IA aplicada con la industria o el sector público y colaboraciones de investigación. No estoy recibiendo nuevos tesistas hasta el semestre 2028-1.",
+      "IA aplicada con la industria o el sector público y colaboraciones de investigación. No recibo nuevos tesistas hasta 2028-1.",
     ctaGo: "cnavarretel@udec.cl",
     archived: "Archivado",
     live: "En línea",
@@ -139,7 +129,7 @@ const work = {
       years: "2026",
       title: "PuroChile",
       meta: "A reconciliation protocol for AI agents",
-      text: "AI agents can read any number of sources in seconds; what they cannot do alone is reconcile them. PuroChile is a set of rules no step may skip: every figure is rebuilt from its parts, checked against what the official source published, and the difference declared when it does not match. It is developed at the CDIA, and Chile's public data is its first test.",
+      text: "A protocol so AI agents reconcile sources instead of just reading them: every figure is rebuilt from its parts and checked against the official source. Developed at the CDIA, tested on Chile's public data.",
       facts: [
         "Country, 16 regions, 56 provinces, 346 communes",
         "Census 2024 · Casen · SII · DEIS · Mineduc",
@@ -156,7 +146,7 @@ const work = {
       years: "2017 — 2021",
       title: "DataChile",
       meta: "National open-data observatory",
-      text: "Core contributor to Chile's flagship open-data observatory: economic, demographic and complexity profiles for every commune in the country, explored by millions of people.",
+      text: "Chile's open-data observatory: a profile for every commune, used by millions. I was part of the core team.",
       state: "archived",
       fill: "",
     },
@@ -165,7 +155,7 @@ const work = {
       years: "2022",
       title: "MonProgramme 2022",
       meta: "French presidential election",
-      text: "Citizens assembled their own government programme from more than a hundred candidate proposals. The participation data became the Nature Human Behaviour paper on political divisiveness.",
+      text: "Citizens built their own programme from 100+ candidate proposals. The data led to a Nature Human Behaviour paper.",
       state: "archived",
       fill: "mile--mist",
     },
@@ -174,7 +164,7 @@ const work = {
       years: "2019",
       title: "Chilecracia",
       meta: "Chilean social outbreak",
-      text: "A pairwise-comparison platform that measured citizen priorities during the 2019 outbreak — disagreement quantified while it was still happening.",
+      text: "Measured citizen priorities during the 2019 outbreak, while it was happening.",
       state: "archived",
       fill: "",
     },
@@ -214,7 +204,7 @@ const work = {
       years: "2026",
       title: "PuroChile",
       meta: "Un protocolo de conciliación para agentes de IA",
-      text: "Un agente de IA puede leer cualquier cantidad de fuentes en segundos. Lo que no logra por sí solo es conciliarlas. PuroChile es un conjunto de reglas que ningún paso puede saltarse: cada cifra se reconstruye desde sus partes, se contrasta con lo que publicó la fuente oficial y, si no cuadra, se declara la diferencia. Se desarrolla en el CDIA y su primera prueba son los datos públicos de Chile.",
+      text: "Un protocolo para que los agentes de IA concilien fuentes y no solo las lean: cada cifra se reconstruye desde sus partes y se contrasta con la fuente oficial. Lo desarrollamos en el CDIA con los datos públicos de Chile.",
       facts: [
         "País, 16 regiones, 56 provincias, 346 comunas",
         "Censo 2024 · Casen · SII · DEIS · Mineduc",
@@ -231,7 +221,7 @@ const work = {
       years: "2017 — 2021",
       title: "DataChile",
       meta: "Observatorio nacional de datos abiertos",
-      text: "Colaborador central del principal observatorio de datos abiertos de Chile: perfiles económicos, demográficos y de complejidad de cada comuna, consultados por millones de personas.",
+      text: "El observatorio de datos abiertos de Chile: un perfil por comuna, consultado por millones. Fui parte del equipo central.",
       state: "archived",
       fill: "",
     },
@@ -240,7 +230,7 @@ const work = {
       years: "2022",
       title: "MonProgramme 2022",
       meta: "Elección presidencial francesa",
-      text: "Los ciudadanos armaron su propio programa de gobierno con más de cien propuestas de los candidatos. Los datos de participación dieron origen al artículo de Nature Human Behaviour sobre divisividad política.",
+      text: "Los ciudadanos armaron su programa con más de cien propuestas de los candidatos. Los datos llevaron a un artículo en Nature Human Behaviour.",
       state: "archived",
       fill: "mile--mist",
     },
@@ -249,7 +239,7 @@ const work = {
       years: "2019",
       title: "Chilecracia",
       meta: "Estallido social chileno",
-      text: "Plataforma de comparaciones pareadas que midió las prioridades ciudadanas durante el estallido de 2019. Cuantificó el desacuerdo mientras todavía ocurría.",
+      text: "Midió las prioridades ciudadanas durante el estallido de 2019, mientras ocurría.",
       state: "archived",
       fill: "",
     },
@@ -357,9 +347,6 @@ function IndexPage() {
               <p className="t-small" style={{marginTop: "1.1rem", maxWidth: "42ch", marginInline: "auto"}}>
                 {c.heroNote}
               </p>
-              <p className="t-accent" style={{marginTop: "1.6rem"}}>
-                / {c.aside} /
-              </p>
             </div>
 
             <div style={{display: "flex", flexWrap: "wrap", gap: "0.6rem", justifyContent: "center"}}>
@@ -410,9 +397,6 @@ function IndexPage() {
             <p className="t-body" style={{maxWidth: "62ch", marginInline: "auto"}}>
               {c.bio}
             </p>
-            <div className="tagrow" style={{justifyContent: "center"}}>
-              {[...c.ghostLeft, ...c.ghostRight].map((w) => <span key={w}>{w}</span>)}
-            </div>
           </div>
         </section>
 
@@ -424,7 +408,6 @@ function IndexPage() {
               title={c.infoTitle}
               lead={c.infoLead}
               poseAlt={c.infoPose}
-              note={c.infoNote}
               stations={c.infoStations}
               firma="carlosnavarrete.cl"
             />
@@ -446,7 +429,6 @@ function IndexPage() {
                 const body = (
                   <>
                     <Ilus name={WORK_ICONS[p.title]} className="mile__ilus" />
-                    <div className="mile__num">{p.n}</div>
                     <div className="mile__year">{p.years}</div>
                     <h3 className="mile__title">{p.title}</h3>
                     <div className="mile__meta">{p.meta}</div>
@@ -517,7 +499,6 @@ function IndexPage() {
             </div>
 
             <div className="reveal">
-              <p className="t-micro" style={{marginBottom: "0.6rem"}}>{c.latest}</p>
               <div className="rows">
                 {latest.map((col) => (
                   <a key={col.url} href={col.url} target="_blank" rel="noreferrer" className="row">
@@ -564,7 +545,7 @@ function IndexPage() {
                     <span className="row__kind">{KINDS[item.kind][language]}</span>
                     {item.outlet} <span className="row__go">↗</span>
                   </span>
-                  <span className="row__note">{item[language].note}</span>
+                  {allNews && <span className="row__note">{item[language].note}</span>}
                 </a>
               ))}
             </div>
@@ -622,4 +603,4 @@ function IndexPage() {
 
 export default IndexPage;
 
-export const Head = () => <Seo pathname="/" includePerson />;
+export const Head = () => <Seo pathname="/" pageType="ProfilePage" />;

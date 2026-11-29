@@ -1,7 +1,7 @@
 import React, {useMemo, useState} from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import {Seo} from "../components/Seo";
+import {Seo, PERSON_ID} from "../components/Seo";
 import {useLanguage} from "../helpers/useLanguage";
 import {useReveal} from "../helpers/useReveal";
 import {AntesAhora} from "../components/Linea";
@@ -189,8 +189,34 @@ export default OpEdPage;
 
 export const Head = () => (
   <Seo
-    title="Writing"
-    description="Seventeen opinion columns by Carlos Navarrete in El Mostrador on artificial intelligence, employment, democracy and education in Chile."
+    title="Columns on AI, Work and Democracy"
+    description={`${columns.length} opinion columns by Carlos Navarrete in El Mostrador (in Spanish) on generative AI, employment, education and democracy in Chile, published since 2025.`}
     pathname="/op-ed/"
+    pageType="CollectionPage"
+    breadcrumb="Op-ed"
+    page={{
+      dateModified: columns.map((col) => col.date).sort().pop(),
+      mainEntity: {
+        "@type": "ItemList",
+        name: "Opinion columns by Carlos Navarrete in El Mostrador",
+        itemListOrder: "https://schema.org/ItemListOrderDescending",
+        numberOfItems: columns.length,
+        itemListElement: columns.map((col, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          item: {
+            "@type": "OpinionNewsArticle",
+            headline: col.title,
+            alternativeHeadline: col.titleEn,
+            description: col.lede,
+            datePublished: col.date,
+            inLanguage: "es",
+            url: col.url,
+            author: {"@id": PERSON_ID},
+            publisher: {"@type": "NewsMediaOrganization", name: "El Mostrador", url: "https://www.elmostrador.cl"},
+          },
+        })),
+      },
+    }}
   />
 );
