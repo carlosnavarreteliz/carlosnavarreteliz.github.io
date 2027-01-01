@@ -603,4 +603,4 @@ function IndexPage() {
 
 export default IndexPage;
 
-export const Head = () => <Seo pathname="/" pageType="ProfilePage" />;
+export const Head = () => <Seo pathname="/en/" pageType="ProfilePage" />;

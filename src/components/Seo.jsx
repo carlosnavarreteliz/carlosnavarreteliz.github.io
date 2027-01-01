@@ -13,13 +13,14 @@ import React from "react";
 //     jsonLd={[…]}                                 // extra standalone nodes for the @graph
 //   />
 //
-// The home page (pathname "/") is a ProfilePage about the Person and needs
+// The English home (pathname "/en/") is a ProfilePage about the Person and needs
 // none of the props. Every indexable page carries one JSON-LD @graph with the
 // Person, the WebSite, the page itself and, on inner pages, a BreadcrumbList,
 // all linked by @id so the pieces read as one entity across the site.
 //
-// Language: English and Spanish share one URL (the toggle is client-side and
-// the server always renders English), so there is no hreflang. og:locale says
+// Language: the Spanish home and CV are static pages (static/index.html and
+// static/cv/). These Gatsby pages are the English site; only the two homes are
+// paired with hreflang. og:locale says
 // English with a Spanish alternate, and the WebSite declares both languages.
 
 export const SITE = {
@@ -176,7 +177,7 @@ export function Seo({
   title,
   fullTitle,
   description,
-  pathname = "/",
+  pathname = "/en/",
   pageType,
   breadcrumb,
   page,
@@ -186,7 +187,7 @@ export function Seo({
   noindex = false,
   children,
 }) {
-  const isHome = pathname === "/";
+  const isHome = pathname === "/en/";
   const url = `${SITE.url}${pathname}`;
   const pageTitle = fullTitle || (title ? `${title}${SITE.titleSuffix}` : SITE.homeTitle);
   const pageDescription = description || SITE.description;
@@ -245,6 +246,10 @@ export function Seo({
         }
       />
       {!noindex && <link rel="canonical" href={url} />}
+      {/* "/" is the Spanish home (static/index.html); "/en/" is its English pair. */}
+      {isHome && <link rel="alternate" hrefLang="es" href={HOME_URL} />}
+      {isHome && <link rel="alternate" hrefLang="en" href={url} />}
+      {isHome && <link rel="alternate" hrefLang="x-default" href={HOME_URL} />}
       <meta name="author" content={SITE.name} />
       <meta name="theme-color" content="#edf2f7" />
 

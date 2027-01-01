@@ -41,10 +41,24 @@ const FORBIDDEN = /streamdata|hidalgo|datawheel|riveros|constitutin\.cl/i;
 // out of llms-full.txt.
 const PAGES = {
   "/": {
-    label: "Home",
+    label: "Inicio (Spanish home)",
     priority: 1.0,
     changefreq: "weekly",
-    sources: ["src/pages/index.js", "src/data/columns.js", "src/data/news.js", "src/components", "static/carlos-navarrete.jpg"],
+    sources: ["static/index.html", "static/mural"],
+    images: () => ["/mural/portada-og.jpg", "/mural/mural-4.webp"],
+  },
+  "/cv/": {
+    label: "Currículum (Spanish)",
+    priority: 0.9,
+    changefreq: "monthly",
+    sources: ["static/cv"],
+    images: () => ["/cv/carlos-navarrete-podio.webp"],
+  },
+  "/en/": {
+    label: "Home (English)",
+    priority: 0.9,
+    changefreq: "weekly",
+    sources: ["src/pages/en.js", "src/data/columns.js", "src/data/news.js", "src/components", "static/carlos-navarrete.jpg"],
     images: () => [siteMetadata.image],
   },
   "/about/": {
@@ -76,6 +90,9 @@ const PAGES = {
     sources: ["src/pages/courses.jsx"],
   },
 };
+
+// Hand-made pages copied from static/ as they are: Gatsby does not know them.
+const STATIC_PAGES = ["/", "/cv/"];
 
 const EXCLUDE = [/^\/404/, /^\/dev-404-page/];
 
@@ -169,7 +186,7 @@ function loadSiteData(reporter) {
     publications: ["src/pages/research.jsx", "publications"],
     courses: ["src/pages/courses.jsx", "courses"],
     coursesCopy: ["src/pages/courses.jsx", "t"],
-    work: ["src/pages/index.js", "work"],
+    work: ["src/pages/en.js", "work"],
   };
   const data = {};
   for (const [key, [file, name]] of Object.entries(wanted)) {
@@ -307,7 +324,7 @@ function buildLlmsTxt({pages, data}) {
   L.push("- Projects and platforms listed on the site were built by teams; he co-led or helped build them.");
   if (reopens) L.push(`- Thesis students: not accepting new thesis students until the ${reopens} semester.`);
   L.push(`- Contact: ${siteMetadata.email}`);
-  L.push("- Languages: the site is bilingual. English and Spanish share the same URLs (a toggle switches language in the browser); the HTML served to crawlers is English. His opinion columns are written in Spanish.");
+  L.push("- Languages: the home page and the CV (/cv/) are in Spanish; the English site starts at /en/. His opinion columns are written in Spanish.");
   L.push("");
   L.push(`En español: ${siteMetadata.summaryEs} Fue elegido uno de los 100 Jóvenes Líderes de Chile 2026 (Revista Sábado de El Mercurio y Universidad Adolfo Ibáñez).${reopens ? ` No está recibiendo nuevos tesistas hasta el semestre ${reopens}.` : ""} Contacto: ${siteMetadata.email}.`);
   L.push("");
@@ -351,7 +368,7 @@ function buildLlmsTxt({pages, data}) {
   if (live.length) {
     L.push("## Projects online (built with teams)", "");
     for (const w of live) L.push(`- [${w.title}](${w.url}): ${w.meta}. ${w.text}`);
-    L.push(`- [All projects, including archived ones](${SITE_URL}/#work)`);
+    L.push(`- [All projects, including archived ones](${SITE_URL}/en/#work)`);
     L.push("");
   }
 
@@ -387,7 +404,7 @@ function buildLlmsFullTxt({pages, data}) {
     "",
     `> ${siteMetadata.summary}`,
     "",
-    `Generated from the site on ${TODAY}. Each section below is one page, as served in English; the same URLs also show a Spanish version. A shorter overview is at ${SITE_URL}/llms.txt. Contact: ${siteMetadata.email}.`,
+    `Generated from the site on ${TODAY}. Each section below is one page; the home page and the CV are in Spanish, the rest in English. A shorter overview is at ${SITE_URL}/llms.txt. Contact: ${siteMetadata.email}.`,
   ];
 
   for (const [pagePath, page] of pages) {
@@ -434,8 +451,7 @@ exports.onPostBuild = async ({graphql, reporter}) => {
   }
 
   const order = Object.keys(PAGES);
-  const pages = data.allSitePage.nodes
-    .map(({path: pagePath}) => pagePath)
+  const pages = [...STATIC_PAGES, ...data.allSitePage.nodes.map(({path: pagePath}) => pagePath)]
     .filter((pagePath) => !EXCLUDE.some((re) => re.test(pagePath)))
     .map((pagePath) => {
       const stem = `src/pages${pagePath.replace(/\/$/, "")}`;

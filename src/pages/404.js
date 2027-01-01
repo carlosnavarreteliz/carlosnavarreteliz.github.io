@@ -55,9 +55,10 @@ const NotFoundPage = () => {
           {c.text}
         </p>
 
-        <Link to="/" className="btn">
+        {/* "/" is a static page outside Gatsby: a plain link, not a <Link>. */}
+        <a href="/" className="btn">
           <span className="arrow">←</span> {c.home}
-        </Link>
+        </a>
 
         <div style={{marginTop: "2.75rem"}}>
           <p className="t-micro" style={{marginBottom: "0.9rem"}}>{c.elsewhere}</p>

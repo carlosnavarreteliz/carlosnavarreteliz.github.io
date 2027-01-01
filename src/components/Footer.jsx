@@ -9,8 +9,8 @@ const t = {
     elsewhere: "Elsewhere",
     nav: "Site",
     links: [
-      {href: "/#work", label: "Work"},
-      {href: "/#writing", label: "Writing"},
+      {href: "/en/#work", label: "Work"},
+      {href: "/en/#writing", label: "Writing"},
       {href: "/research/", label: "Publications"},
       {href: "/courses/", label: "Teaching"},
     ],
@@ -22,8 +22,8 @@ const t = {
     elsewhere: "También en",
     nav: "Sitio",
     links: [
-      {href: "/#work", label: "Proyectos"},
-      {href: "/#writing", label: "Columnas"},
+      {href: "/en/#work", label: "Proyectos"},
+      {href: "/en/#writing", label: "Columnas"},
       {href: "/research/", label: "Publicaciones"},
       {href: "/courses/", label: "Docencia"},
     ],

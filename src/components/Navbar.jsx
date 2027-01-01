@@ -4,15 +4,15 @@ import {SocialIcon} from "./SocialIcons";
 
 const navLabels = {
   en: [
-    {href: "/#work", label: "Work"},
-    {href: "/#writing", label: "Writing"},
+    {href: "/en/#work", label: "Work"},
+    {href: "/en/#writing", label: "Writing"},
     {href: "/research/", label: "Publications"},
     {href: "/courses/", label: "Teaching"},
     {href: "/about/", label: "About"},
   ],
   es: [
-    {href: "/#work", label: "Proyectos"},
-    {href: "/#writing", label: "Columnas"},
+    {href: "/en/#work", label: "Proyectos"},
+    {href: "/en/#writing", label: "Columnas"},
     {href: "/research/", label: "Publicaciones"},
     {href: "/courses/", label: "Docencia"},
     {href: "/about/", label: "Sobre mí"},
@@ -51,7 +51,7 @@ export default function Navbar({language = "en", setLanguage}) {
   // the stylesheet's `scroll-behavior`, which is already switched off under
   // prefers-reduced-motion.
   const onBrandClick = (event) => {
-    if (window.location.pathname !== "/") return;
+    if (window.location.pathname !== "/en/") return;
     event.preventDefault();
     setOpen(false);
     if (window.location.hash)
@@ -63,7 +63,7 @@ export default function Navbar({language = "en", setLanguage}) {
     <>
       <nav className={`nav${pinned ? " nav--pinned" : ""}`}>
         <div className="wrap nav__inner">
-          <a href="/" className="nav__brand" onClick={onBrandClick} aria-label="Carlos Navarrete — home">
+          <a href="/en/" className="nav__brand" onClick={onBrandClick} aria-label="Carlos Navarrete — home">
             <Logo size={32} />
             <span style={{minWidth: 0}}>
               <span className="nav__name">Carlos Navarrete</span>

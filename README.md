@@ -24,6 +24,14 @@ pnpm lint       # eslint (flat config)
 pnpm clean      # gatsby clean
 ```
 
+## Portada y CV en español
+
+`/` y `/cv/` son HTML estático, sin React: `static/index.html`,
+`static/cv/index.html` y las imágenes de `static/mural/`. Se generan desde el
+diseño hecho en Claude Design y se editan ahí o directamente en esos archivos.
+Las páginas de Gatsby son el sitio en inglés, que parte en `/en/`.
+Todas usan la misma etiqueta de Google Analytics (`G-15VXRGSWZR`).
+
 ## Deploy (GitHub Pages)
 
 The site is a static build (`public/`) served by GitHub Pages from the
