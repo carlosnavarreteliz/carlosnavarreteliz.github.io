@@ -1,0 +1,1209 @@
+# Carlos Navarrete: full text of carlosnavarrete.cl
+
+> Carlos Navarrete is Assistant Professor at the Faculty of Engineering, Universidad de Concepción (Chile), deputy director of its Center for Data and Artificial Intelligence (CDIA) and associate researcher at the Millennium Nucleus MEPOP. He studies generative AI as the industrial revolution of our time: its effects on work, education, public debate and democracy.
+
+Generated from the site on 2027-01-01. Each section below is one page; the home page and the CV are in Spanish, the rest in English. A shorter overview is at https://carlosnavarrete.cl/llms.txt. Contact: cnavarretel@udec.cl.
+
+---
+
+# Carlos Navarrete | Académico y consultor en inteligencia artificial
+
+URL: https://carlosnavarrete.cl/
+
+## Investigo cómo la IA cambia el trabajo y la democracia, y ayudo a empresas e instituciones a adoptarla.
+
+Profesor de la Universidad de Concepción y subdirector de su Centro de Datos e Inteligencia Artificial (CDIA).
+
+[Ver currículum](https://carlosnavarrete.cl/cv/)
+
+Hacia 1450, la imprenta
+
+### Toda revolución industrial cambió quién decide. Esta ya empezó.
+
+### Charlas
+
+Hablo de IA, trabajo y democracia ante universidades, empresas e instituciones públicas.
+
+- Universidad Nacional de San Martín RSA KIRDSA 2026
+- Harvard Kennedy School Economic Complexity 2025
+- Universidad de Chile SAET Conference 2024
+- University of Amsterdam Computational Social Choice 2022
+- HEC Paris Algorithmic Law and Society 2021
+- Utrecht University Geography of Innovation 2019
+- University of Manchester Triple Helix Conference 2018
+
+[Invítame a una charla](mailto:cnavarretel@udec.cl?subject=Invitaci%C3%B3n%20a%20charla)
+
+Hacia 1760, el vapor
+
+### Investigación
+
+Mido el sentimiento anti-IA, el rechazo al cambio tecnológico actual, con un fondo VRID Iniciación 2026 de la Universidad de Concepción.
+
+[Noticias UdeC, 6 de noviembre de 2026](https://noticias.udec.cl/vrid-iniciacion-2026-adjudica-18-proyectos-para-impulsar-el-inicio-de-nuevas-trayectorias-investigativas/)
+
+Hacia 1870, la electricidad
+
+### Plataformas de datos
+
+Cinco herramientas públicas que construimos en equipo. Enciende una para verla.
+
+#### DataChile
+
+2017 a 2021
+
+Observatorio de datos abiertos con un perfil para cada comuna de Chile, que consultaron millones de personas. Fui parte del equipo central. Hoy está archivado.
+
+#### Chilecracia
+
+2019
+
+Midió las prioridades de la ciudadanía durante el estallido social, mientras ocurría. Hoy está archivada.
+
+#### MonProgramme
+
+2022
+
+En la elección presidencial francesa, cada persona armó su programa con más de cien propuestas de los candidatos. Con esos datos hicimos el artículo de Nature Human Behaviour.
+
+[Leer el artículo](https://www.nature.com/articles/s41562-023-01755-x)
+
+#### AI World
+
+En línea
+
+Mapa de las capacidades de inteligencia artificial del mundo: quién puede construir qué, y dónde.
+
+[Abrir aiworld.eu](https://aiworld.eu)
+
+#### PuroChile
+
+2026
+
+Un protocolo para que los agentes de IA concilien cada cifra con su fuente oficial. Lo desarrollamos en el CDIA y lo probamos con datos públicos de las 346 comunas de Chile.
+
+[Abrir purochile.ai](https://purochile.ai)
+
+Hacia 1940, la computación
+
+### Publicaciones
+
+Poder político, confianza en la democracia y cambio tecnológico. Citas de Google Scholar a diciembre de 2026.
+
+#### Surging scientific capabilities in cities worldwide after significant earthquakes
+
+Global Environmental Change, 2026. 1 cita. [Leer en SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5211336)
+
+#### 'It's the economy, stupid': mapping electoral divisiveness in Chile from 1989 to 2021
+
+Regional Studies, Regional Science, 2025. 1 cita. [Leer en Taylor & Francis](https://www.tandfonline.com/doi/full/10.1080/21681376.2025.2518158)
+
+#### Talent is Everywhere, Mobility is Not: Mapping the Topological Anchors of Educational Pathways
+
+Manuscrito en arXiv, 2025. 2 citas. [Leer en arXiv](https://arxiv.org/abs/2512.16457)
+
+#### Mapping Election Polarization and Competitiveness using Election Results
+
+Manuscrito en arXiv, 2024. 2 citas. [Leer en arXiv](https://arxiv.org/abs/2308.10862)
+
+#### Understanding political divisiveness using online participation data from the 2022 French and Brazilian presidential elections
+
+Nature Human Behaviour, 2023. 28 citas. Mide qué propuestas dividen a un electorado. [Leer en Nature](https://www.nature.com/articles/s41562-023-01755-x)
+
+#### Measuring and controlling divisiveness in rank aggregation
+
+Actas de IJCAI 2023, páginas 2616 a 2623. 15 citas. [Leer en IJCAI](https://doi.org/10.24963/ijcai.2023/291)
+
+#### Unraveling Citizen Division and Polarization during Elections
+
+Tesis de doctorado, Université Paul Sabatier, Toulouse III, 2023. [Leer en HAL](https://theses.hal.science/tel-04424764)
+
+#### The scientific and technological cross-space: is technological diversification driven by scientific endogenous capacity?
+
+Research Policy, 2022. 110 citas, mi artículo más citado. [Leer en ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S0048733320300950)
+
+#### Patents as indicators of the technological position of countries on a global level?
+
+Scientometrics, 2022. 17 citas. [Leer en Springer](https://link.springer.com/article/10.1007/s11192-022-04268-y)
+
+Hoy, la inteligencia artificial generativa
+
+### Columnas
+
+La imprenta abarató copiar. La IA generativa abarata redactar. En El Mostrador escribo sobre qué pasa con la persona que firma.
+
+- [17 ago 2026 Primero existe la inteligencia artificial, luego pienso](https://www.elmostrador.cl/noticias/opinion/columnas/2026/08/17/primero-existe-la-inteligencia-artificial-luego-pienso/)
+- [17 jul 2026 El costo de dar las gracias](https://www.elmostrador.cl/noticias/opinion/columnas/2026/07/17/el-costo-de-dar-las-gracias/)
+- [24 may 2026 ¿Serán las licencias de inteligencia artificial el nuevo impuesto al empleo?](https://www.elmostrador.cl/noticias/opinion/columnas/2026/05/24/seran-las-licencias-de-inteligencia-artificial-el-nuevo-impuesto-al-empleo/)
+- [31 mar 2026 Fin de la gratuidad para mayores de 30 años: un portazo a la clase media técnica](https://www.elmostrador.cl/noticias/opinion/columnas/2026/03/31/fin-de-la-gratuidad-para-mayores-de-30-anos-un-portazo-a-la-clase-media-tecnica/)
+- [16 mar 2026 La rebelión de la humanidad contra las máquinas: ¿un futuro distópico?](https://www.elmostrador.cl/noticias/opinion/columnas/2026/03/16/la-rebelion-de-la-humanidad-contra-las-maquinas-un-futuro-distopico/)
+- [28 ene 2026 El laberinto de la movilidad social y el rol de las universidades regionales](https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/28/el-laberinto-de-la-movilidad-social-y-el-rol-de-las-universidades-regionales/)
+- [13 ene 2026 La silenciosa erosión de la educación pública](https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/13/la-silenciosa-erosion-de-la-educacion-publica/)
+- [2 ene 2026 Yo, humano](https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/02/yo-humano/)
+- [11 dic 2025 El destino de dirigir a Chile](https://www.elmostrador.cl/noticias/opinion/columnas/2025/12/11/el-destino-de-dirigir-a-chile/)
+- [3 dic 2025 Inteligencia artificial, desigualdad real: el costo social de un acceso desigual a la IA](https://www.elmostrador.cl/noticias/opinion/columnas/2025/12/03/inteligencia-artificial-desigualdad-real-el-costo-social-de-un-acceso-desigual-a-la-ia/)
+- [18 nov 2025 Elecciones: Chile es un pueblo al sur y al norte de Santiago](https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/18/elecciones-chile-es-un-pueblo-al-sur-y-al-norte-de-santiago/)
+- [8 nov 2025 La indiferencia frente a la verdad en la era digital](https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/08/la-indiferencia-frente-a-la-verdad-en-la-era-digital/)
+- [2 nov 2025 La inteligencia artificial y la destrucción de empleos en Chile](https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/02/la-inteligencia-artificial-y-la-destruccion-de-empleos-en-chile/)
+- [28 oct 2025 Regiones vs. Santiago: la segunda lectura de las presidenciales](https://www.elmostrador.cl/noticias/opinion/columnas/2025/10/28/regiones-vs-santiago-la-segunda-lectura-de-las-presidenciales/)
+- [18 oct 2025 Cómo ganar una elección presidencial: divide y vencerás](https://www.elmostrador.cl/noticias/opinion/columnas/2025/10/18/como-ganar-una-eleccion-presidencial-divide-y-venceras/)
+- [2 ago 2025 Primarias presidenciales: ¿para qué?](https://www.elmostrador.cl/noticias/opinion/columnas/2025/08/02/primarias-presidenciales-para-que/)
+- [3 mar 2025 El criptoescándalo y la supervivencia política de Javier Milei](https://www.elmostrador.cl/noticias/opinion/columnas/2025/03/03/el-criptoescandalo-y-la-supervivencia-politica-de-javier-milei/)
+
+21 de noviembre de 2026
+
+#### [Chile, un buen cliente de la IA](https://www.elmostrador.cl/noticias/opinion/columnas/2026/11/21/chile-un-buen-cliente-de-la-ia/)
+
+Un país puede tener acceso a la mejor inteligencia artificial (IA) del mundo y aun así quedarse fuera de ella.
+
+[Ver las 18 columnas en El Mostrador](https://www.elmostrador.cl/autor/carlos-navarrete/)
+
+### Trayectoria
+
+Doctor por la Université de Toulouse, director del MIET e investigador adjunto del Núcleo Milenio MEPOP.
+
+[Ver currículum](https://carlosnavarrete.cl/cv/) [Descargar PDF](https://carlosnavarrete.cl/cv/cv-carlos-navarrete.pdf)
+
+### Escríbeme
+
+[cnavarretel@udec.cl](mailto:cnavarretel@udec.cl)
+
+Para charlas y prensa, indica fecha, ciudad y público. Los proyectos con empresas y sector público van por el CDIA. No recibo tesistas nuevos hasta 2028-1.
+
+[Google Scholar](https://scholar.google.com/citations?user=JqTxoC0AAAAJ) [LinkedIn](https://www.linkedin.com/in/cnavarreteliz/) [El Mostrador](https://www.elmostrador.cl/autor/carlos-navarrete/) [CDIA](https://cdia.udec.cl)
+
+---
+
+# Currículum de Carlos Navarrete Lizama | IA, trabajo y democracia
+
+URL: https://carlosnavarrete.cl/cv/
+
+[Carlos Navarrete](https://carlosnavarrete.cl/)
+
+Académico y consultor en inteligencia artificial
+
+## Carlos Navarrete Lizama
+
+Investigo cómo la IA generativa cambia el trabajo, la educación y la democracia, y dirijo proyectos para que empresas e instituciones la adopten. He publicado en Nature Human Behaviour, Research Policy y Global Environmental Change.
+
+[Descargar CV en PDF](https://carlosnavarrete.cl/cv/cv-carlos-navarrete.pdf) [ORCID](https://orcid.org/0000-0002-8977-2159) [Scholar](https://scholar.google.com/citations?user=JqTxoC0AAAAJ) [LinkedIn](https://www.linkedin.com/in/cnavarreteliz/) [GitHub](https://github.com/carlosnavarreteliz)
+
+- Subdirector Centro de Datos e Inteligencia Artificial (CDIA)
+- Profesor Asistente Facultad de Ingeniería, Universidad de Concepción
+- Director Magíster en Innovación y Emprendimiento Tecnológico (MIET)
+- Investigador adjunto Núcleo Milenio MEPOP
+
+### Concepción, Toulouse, Utrecht, Concepción
+
+Ciudades donde he estudiado y trabajado desde 2012, según su latitud, y sedes de charlas.
+
+- Estudio
+- Trabajo
+- Charla
+
+Utrecht Toulouse Ecuador Concepción
+
+Ingeniería Civil Industrial Universidad de Concepción, 2012–2016
+
+
+Ph.D. in Computer Science Université de Toulouse, 2020–2023
+
+Visiting Fellow Data Science Group, UdeC, 2023
+
+Visiting Fellow Utrecht University, 2023
+
+Profesor Asistente UdeC, 2023–hoy
+
+Subdirector CDIA, 2026–hoy
+
+Manchester Utrecht HEC Paris Amsterdam Harvard Kennedy
+
+School Santiago Buenos Aires 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+
+Concepción Toulouse Utrecht
+
+Ingeniería Civil Industrial Universidad de Concepción, 2012–2016
+
+
+Plataformas nacionales
+
+de datos abiertos
+
+Ph.D. in Computer Science Université de Toulouse, 2020–2023
+
+Visiting Fellow Concepción y Utrecht, 2023
+
+Profesor Asistente 2023–hoy
+
+Subdirector CDIA, 2026–hoy
+
+Manchester Utrecht HEC Paris Amsterdam Santiago Harvard Kennedy School Buenos Aires 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026
+
+2012 2015 2018 2021 2024 hoy
+
+### Formación
+
+2020–2023
+
+Ph.D. in Computer Science
+
+Université de Toulouse, Francia. Financiado por ANITI. Supervisor: Umberto Grandi
+
+Tesis: [Unraveling Citizen Division and Polarization during Elections](https://theses.hal.science/tel-04424764)
+
+2023
+
+Visiting Fellow, Department of Human Geography
+
+Utrecht University, Países Bajos. Supervisor: Pierre-Alexandre Balland
+
+2023
+
+Visiting Fellow, Data Science Group
+
+Universidad de Concepción, Chile. Supervisor: Guillermo Cabrera
+
+2012–2016
+
+Ingeniería Civil Industrial, summa cum laude
+
+Universidad de Concepción, Chile. Supervisor: Pablo Catalán
+
+### Experiencia
+
+#### Universidad de Concepción
+
+2026–hoy
+
+Subdirector
+
+Centro de Datos e Inteligencia Artificial (CDIA)
+
+2023–hoy
+
+Profesor Asistente
+
+Facultad de Ingeniería
+
+Actual
+
+Director
+
+Magíster en Innovación y Emprendimiento Tecnológico (MIET)
+
+2021
+
+Lecturer
+
+Departamento de Ingeniería Industrial
+
+2015–2017
+
+Ayudante de investigación
+
+Center of Innovation System Studies (CIS2)
+
+#### Núcleo Milenio MEPOP
+
+2025–hoy
+
+Investigador adjunto
+
+Política, Opinión Pública y Medios en Chile
+
+
+2017–2020
+
+Senior Full-stack Developer
+
+Plataformas nacionales de datos abiertos
+
+2018–2020
+
+Office Manager
+
+Oficina de Concepción
+
+### Distinciones
+
+2026
+
+[100 Jóvenes Líderes de Chile](https://carlosnavarrete.cl/recognition/sabado-100-jovenes-lideres-2026-perfil.jpg)
+
+Revista Sábado, El Mercurio, y Universidad Adolfo Ibáñez
+
+2025
+
+Distinción por evaluación docente
+
+Facultad de Ingeniería, Universidad de Concepción
+
+### Publicaciones
+
+#### Publicados
+
+2026
+
+[Surging scientific capabilities in cities worldwide after significant earthquakes](https://doi.org/10.1016/j.gloenvcha.2025.103109)
+
+Liang, Y., Navarrete, C., y Wang, J.
+
+Global Environmental Change, 96, 103109
+
+2025
+
+[‘It’s the economy, stupid’: mapping electoral divisiveness in Chile from 1989 to 2021](https://doi.org/10.1080/21681376.2025.2518158)
+
+Bustamante, A., Parada-Contzen, M., y Navarrete, C.
+
+Regional Studies, Regional Science, 12(1), 554–573
+
+2023
+
+[Understanding political divisiveness using online participation data from the 2022 French and Brazilian presidential elections](https://doi.org/10.1038/s41562-023-01755-x)
+
+
+Nature Human Behaviour, 8(1), 137–148
+
+2023
+
+[Measuring and controlling divisiveness in rank aggregation](https://doi.org/10.24963/ijcai.2023/291)
+
+
+Proceedings of the Thirty-Second International Joint Conference on Artificial Intelligence (IJCAI), 2616–2623
+
+2022
+
+[The scientific and technological cross-space: is technological diversification driven by scientific endogenous capacity?](https://doi.org/10.1016/j.respol.2020.104016)
+
+Catalán, P., Navarrete, C., y Figueroa, F.
+
+Research Policy, 51(8), 104016
+
+2022
+
+[Patents as indicators of the technological position of countries on a global level?](https://doi.org/10.1007/s11192-022-04268-y)
+
+Mora-Apablaza, L., y Navarrete, C.
+
+Scientometrics, 127(3), 1233–1246
+
+#### Trabajos en curso
+
+2026
+
+Technological capabilities and the uneven emergence of green innovation worldwide
+
+Cruces, L., y Navarrete, C.
+
+En revisión
+
+2025
+
+[Talent is Everywhere, Mobility is Not: Mapping the Topological Anchors of Educational Pathways](https://arxiv.org/abs/2512.16457)
+
+Ríos, F., Muñoz, F., Bravo, V., Castillo, G., Núñez, I., Maluenda-Albornoz, J., y Navarrete, C.
+
+arXiv:2512.16457
+
+2024
+
+[Mapping Election Polarization and Competitiveness using Election Results](https://arxiv.org/abs/2308.10862)
+
+Navarrete, C., Macedo, M., Stojkoski, V., Parada-Contzen, M., y Martínez, C. A.
+
+arXiv:2308.10862
+
+### Proyectos
+
+2026
+
+[Medición del sentimiento anti-IA](https://noticias.udec.cl/vrid-iniciacion-2026-adjudica-18-proyectos-para-impulsar-el-inicio-de-nuevas-trayectorias-investigativas/)
+
+VRID Iniciación 2026, Universidad de Concepción
+
+### Plataformas de datos
+
+2026
+
+[PuroChile](https://purochile.ai)
+
+Conciliación de datos oficiales de Chile para agentes de IA
+
+2026
+
+[AI World](https://aiworld.eu)
+
+Mapa mundial de capacidades en inteligencia artificial
+
+[DataMexico](https://datamexico.org)
+
+
+[Data USA 3.0](https://datausa.io)
+
+
+[DataEstonia](https://data.stat.ee)
+
+
+2017
+
+DataChile
+
+
+### Docencia seleccionada
+
+2025–hoy
+
+Generative Artificial Intelligence
+
+Universidad de Concepción
+
+2024–hoy
+
+Data Visualization
+
+Universidad de Concepción
+
+2025–hoy
+
+Análisis Estadístico Multivariado
+
+Universidad de Concepción
+
+2022
+
+Management of Databases, Master in Finance
+
+Université de Toulouse
+
+### Charlas seleccionadas
+
+2026
+
+RSA Research Network KIRDSA
+
+Universidad Nacional de San Martín, Buenos Aires
+
+2025
+
+Seminar of Economic Complexity, Young Speaker
+
+Harvard Kennedy School
+
+2024
+
+23rd SAET Conference, Political Economy
+
+Universidad de Chile
+
+2022
+
+Seminar on Computational Social Choice
+
+University of Amsterdam
+
+2021
+
+Symposium Algorithmic Law and Society
+
+HEC Paris
+
+2019
+
+Conference on the Geography of Innovation and Complexity
+
+Utrecht University
+
+2018
+
+XVI Triple Helix Conference
+
+University of Manchester
+
+### Columnas de opinión seleccionadas
+
+#### El Mostrador
+
+2026
+
+[Chile, un buen cliente de la IA](https://www.elmostrador.cl/noticias/opinion/columnas/2026/11/21/chile-un-buen-cliente-de-la-ia/)
+
+2026
+
+[Primero existe la inteligencia artificial, luego pienso](https://www.elmostrador.cl/noticias/opinion/columnas/2026/08/17/primero-existe-la-inteligencia-artificial-luego-pienso/)
+
+2026
+
+[El costo de dar las gracias](https://www.elmostrador.cl/noticias/opinion/columnas/2026/07/17/el-costo-de-dar-las-gracias/)
+
+2026
+
+[¿Serán las licencias de inteligencia artificial el nuevo impuesto al empleo?](https://www.elmostrador.cl/noticias/opinion/columnas/2026/05/24/seran-las-licencias-de-inteligencia-artificial-el-nuevo-impuesto-al-empleo/)
+
+2026
+
+[Yo, humano](https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/02/yo-humano/)
+
+2025
+
+[La inteligencia artificial y la destrucción de empleos en Chile](https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/02/la-inteligencia-artificial-y-la-destruccion-de-empleos-en-chile/)
+
+### Habilidades e idiomas
+
+IA generativa
+
+LLMs, agentes, recuperación de información, ajuste fino y evaluación de modelos
+
+Programación y datos
+
+Python, R, JavaScript, SQL, D3, React, PostgreSQL, ClickHouse
+
+Idiomas
+
+Español (nativo), inglés (profesional), francés (B1)
+
+---
+
+# Carlos Navarrete | Generative AI and the Future of Society
+
+URL: https://carlosnavarrete.cl/en/
+
+Carlos Navarrete
+
+Assistant Professor
+
+## Generative AI and the future of society
+
+Every industrial revolution changed who works, who decides and who is left behind. This one is under way.
+
+[Write to me](mailto:cnavarretel@udec.cl) [Google Scholar](https://scholar.google.com/citations?user=JqTxoC0AAAAJ&hl=en) [LinkedIn](https://www.linkedin.com/in/cnavarreteliz/)
+
+[About](https://carlosnavarrete.cl/about/)
+
+AI is the industrial revolution of our time. I measure what it does to society.
+
+Assistant Professor at the Faculty of Engineering, Universidad de Concepción, deputy director of its Center for Data and Artificial Intelligence (CDIA), and associate researcher at the Millennium Nucleus MEPOP.
+
+AI and society
+
+### Every industrial revolution rearranged three things
+
+This one has begun. The question is whether we understand it in time.
+
+#### Who works
+
+Which tasks change hands, and how fast.
+
+#### Who decides
+
+How political power and trust in democracy shift.
+
+#### Who is left behind
+
+Which regions win and which lose when technology concentrates.
+
+carlosnavarrete.cl
+
+projects
+
+### Built with teams for whole populations
+
+Platforms we built together, from the Chilean social outbreak to the French presidential election. Several are no longer online.
+
+- [2026 · PuroChile · A reconciliation protocol for AI agents · A protocol so AI agents reconcile sources instead of just reading them: every figure is rebuilt from its parts and checked against the official source. Developed at the CDIA, tested on Chile's public data. · purochile.ai · Country, 16 regions, 56 provinces, 346 communes Census 2024 · Casen · SII · DEIS · Mineduc Every check published next to the figure Queryable from AI agents over MCP](https://purochile.ai)
+
+2017 — 2021
+
+#### DataChile
+
+National open-data observatory
+
+Chile's open-data observatory: a profile for every commune, used by millions. I was part of the core team.
+
+Archived
+
+2022
+
+#### MonProgramme 2022
+
+French presidential election
+
+Citizens built their own programme from 100+ candidate proposals. The data led to a Nature Human Behaviour paper.
+
+Archived
+
+2019
+
+#### Chilecracia
+
+Chilean social outbreak
+
+Measured citizen priorities during the 2019 outbreak, while it was happening.
+
+Archived
+
+el mostrador
+
+### Writing for the public argument
+
+Seventeen columns on AI, work, democracy and education.
+
+- [17 Aug 2026 · First artificial intelligence exists, then I think · AI, work & inequality](https://www.elmostrador.cl/noticias/opinion/columnas/2026/08/17/primero-existe-la-inteligencia-artificial-luego-pienso/)
+- [17 Jul 2026 · The cost of saying thank you · AI, work & inequality](https://www.elmostrador.cl/noticias/opinion/columnas/2026/07/17/el-costo-de-dar-las-gracias/)
+- [24 May 2026 · Will AI licences become the new tax on employment? · AI, work & inequality](https://www.elmostrador.cl/noticias/opinion/columnas/2026/05/24/seran-las-licencias-de-inteligencia-artificial-el-nuevo-impuesto-al-empleo/)
+
+[All 17 columns](https://carlosnavarrete.cl/op-ed/)
+
+news
+
+### What I have been doing and what I talk about
+
+Interviews, talks and projects in the press.
+
+- [28 Nov 2026 · 100 Young Leaders, Chile 2026 · Recognition · Revista Sábado · El Mercurio](https://carlosnavarrete.cl/recognition/sabado-100-jovenes-lideres-2026-perfil.jpg)
+- [6 Nov 2026 · Measuring anti-AI sentiment: a VRID Iniciación 2026 grant · Project · Noticias UdeC](https://noticias.udec.cl/vrid-iniciacion-2026-adjudica-18-proyectos-para-impulsar-el-inicio-de-nuevas-trayectorias-investigativas/)
+- [24 Sep 2026 · A platform to track the university's Minors · Project · Noticias UdeC](https://noticias.udec.cl/udec-presenta-plataforma-para-fortalecer-la-gestion-y-seguimiento-de-los-minors/)
+- [21 Sep 2026 · AI as a geopolitical conflict · Interview · Radio UdeC](https://www.radioudec.cl/frenar-la-ia-especialista-aborda-riesgos-y-desafios-de-la-inteligencia-artificial/)
+
+### Working on something worth measuring?
+
+Applied AI with industry or the public sector, and research collaborations. Not taking new thesis students until 2028-1.
+
+[cnavarretel@udec.cl](mailto:cnavarretel@udec.cl)
+
+---
+
+# About: Career, Method and Archive | Carlos Navarrete
+
+URL: https://carlosnavarrete.cl/about/
+
+about
+
+## Career, method and archive
+
+Assistant Professor at the Faculty of Engineering, Universidad de Concepción, deputy director of its Center for Data and Artificial Intelligence (CDIA), and associate researcher at the Millennium Nucleus MEPOP. This is how I got here, how I work, and what is left in photographs.
+
+research lines
+
+### The questions that occupy me
+
+Artificial intelligence is not one subject but a set of pressures on things that already mattered: work, education, public argument, and who gets to build. These are the four I am pushing on.
+
+#### Work and the labour market
+
+What generative AI destroys, what it creates, and whether that difference shows up in Chilean data before it shows up in Chilean politics.
+
+#### Narratives and the history of fear
+
+Every wave of automation produced the same argument. Reading the debates of the Industrial Revolution alongside today's is how you tell what is genuinely new from what only feels new.
+
+#### Machines that write and judge
+
+What models prefer when they rank, decide and moralise — and how well any of us can still tell their writing from our own.
+
+#### Agents and democratised capability
+
+Multi-agent systems and small models putting advanced tools within reach of the firms and institutions that were never going to buy them.
+
+A history of revolutions · 02
+
+### Five revolutions, one question
+
+Every general-purpose technology rearranged work, power and territory. The earlier ones were understood late. This one we are watching in real time.
+
+and now?
+
+c. 1450
+
+#### Printing
+
+Copying no longer needs a scribe.
+
+c. 1760
+
+#### Steam
+
+Power stops being human or animal.
+
+c. 1870
+
+#### Electricity
+
+The factory reorganises around a cable.
+
+c. 1940
+
+#### Computing
+
+Calculating stops being a trade.
+
+Today
+
+#### Generative AI
+
+Writing, coding and reasoning enter the machine.
+
+carlosnavarrete.cl
+
+recognition · 2026
+
+### 100 Young Leaders Chile 2026
+
+Named one of Chile's 100 Young Leaders of 2026 by Revista Sábado (El Mercurio) and Universidad Adolfo Ibáñez, for my work in artificial intelligence and in trying to understand its impact: how AI is reshaping the labour market and feeding anti-AI populist movements, and, before that, a measure of which proposals polarise an electorate, published in Nature Human Behaviour.
+
+Revista Sábado, El Mercurio · 28 November 2026
+
+2016 — today
+
+### From data to artificial intelligence
+
+Data 2016 — 2018
+
+2016
+
+#### Industrial Engineering, UdeC
+
+A thesis with Pablo Catalán mapping the global cluster space from 1988 to 2014 — the first version of a question he is still asking. Research follows at the Center for Innovation Systems Studies (CIS2).
+
+2017
+
+#### DataChile
+
+Chile's open-data observatory goes live: economic, demographic and complexity profiles for every commune. Other national data platforms follow, among them one for the Government of Estonia.
+
+Digital democracy 2019 — 2023
+
+2019
+
+#### Chilecracia · Utrecht
+
+A platform that measured citizen priorities live during the social outbreak, and a research stay at Utrecht University.
+
+2020
+
+#### Ph.D. at ANITI, Toulouse
+
+Starts a doctorate at the Artificial and Natural Intelligence Toulouse Institute, on how AI can improve local and global governance: digital and augmented democracy.
+
+2021
+
+#### Asuprioriza · Constitutín
+
+Participation tools for Asunción, Paraguay, and for Chile's constitutional process.
+
+2022
+
+#### MonProgramme · Research Policy
+
+A participation platform for the French election, and the science–technology cross-space study — now his most-cited paper.
+
+2023
+
+#### Ph.D. Toulouse · Nature
+
+Doctorate in Computer Science. The population-scale study of political divisiveness in France and Brazil appears in Nature Human Behaviour.
+
+Artificial intelligence 2024 — today
+
+2024
+
+#### Faculty of Engineering, UdeC
+
+Joins Universidad de Concepción as Assistant Professor, teaching Data Visualization and Multivariate Statistics.
+
+2025
+
+#### Generative AI · MEPOP
+
+Designs and launches the Generative Artificial Intelligence course, joins the Millennium Nucleus MEPOP and receives a teaching distinction from the Faculty.
+
+2026
+
+#### Deputy Director, CDIA
+
+Becomes deputy director of the Center for Data and Artificial Intelligence at the Faculty of Engineering.
+
+2026
+
+#### PuroChile
+
+A protocol for AI agents to reconcile every figure with its official source, tested on Chile's public data.
+
+2026
+
+#### 100 Young Leaders, Chile
+
+Named among Chile's 100 Young Leaders of 2026 by Revista Sábado and Universidad Adolfo Ibáñez, for his work in AI and on understanding its impact.
+
+2026
+
+#### A public voice
+
+Seventeen columns in El Mostrador on AI, work, education and democracy — research argued where it matters.
+
+[Full career on LinkedIn](https://www.linkedin.com/in/cnavarreteliz/)
+
+AI-first
+
+### A team of agents at the frontier of knowledge
+
+I work AI-first. Artificial intelligence does not come in at the end to polish the prose; it is the team the research is done with. An orchestrator breaks the question down and specialised agents work it in parallel — they read, analyse, challenge and verify one another — until only what held up is left. It means working where knowledge is moving: with tools that did not exist two years ago, on questions nobody has closed yet.
+
+session log illustrative
+
+orchestrator reading
+
+Gather everything published on generative AI and employment in Chile since 2023.
+
+reading analysis
+
+41 sources read. Three employment series are comparable with each other.
+
+analysis critique
+
+Hypothesis: the occupations most exposed to AI are growing more slowly.
+
+critique analysis
+
+What about the business cycle? Test it against unexposed sectors before claiming it.
+
+verification orchestrator
+
+Two figures don't match their official source. Flagged, not corrected.
+
+writing human judgement
+
+Draft ready: every claim with its source, every doubt in plain sight.
+
+orchestrate delegate challenge verify decide
+
+/ the judgement is still human; the scale no longer is /
+
+industry & public sector
+
+### Bringing AI into the room
+
+A good part of the work is not code but conversation: sitting down with executive teams at Chilean companies and public institutions to work out what generative AI can actually do for them, what it cannot, and what it would cost to find out. These sessions run through the Faculty of Engineering and the CDIA.
+
+/ the useful question is never whether it works, but where it pays /
+
+archive
+
+### Some of it in photographs
+
+2026
+
+Presenting the Minors platform to the Office of Teaching
+
+Concepción
+
+2025
+
+Panel at the launch of Jeannette von Wolfersdorff's book
+
+Facultad de Ingeniería UdeC
+
+2025
+
+Opening keynote, III Meeting of Doctorates in Linguistics
+
+Concepción
+
+2025
+
+Panel on AI in academia, [genIA] UdeC
+
+Concepción
+
+2026
+
+AI and scientific publishing
+
+Facultad de Ingeniería UdeC
+
+2019
+
+Visiting student, Utrecht University
+
+Netherlands
+
+2017
+
+DataChile launch
+
+Santiago
+
+#### The archive is still thin
+
+Ten years of launches, fieldwork, classrooms and conferences, and only a handful of pictures survived. If you have photographs from any of these projects, they are welcome here.
+
+[Send a photograph](mailto:cnavarretel@udec.cl)
+
+---
+
+# Publications: Polarization and Innovation | Carlos Navarrete
+
+URL: https://carlosnavarrete.cl/research/
+
+Computational social science
+
+## Selected research
+
+How populations divide during elections, and how scientific and technological capabilities accumulate in places. Methods from data science, questions from political science and economic geography.
+
+/ always current on [Google Scholar](https://scholar.google.com/citations?user=JqTxoC0AAAAJ&hl=en) /
+
+### 2026
+
+1 publication
+
+- [1 citation · Surging scientific capabilities in cities worldwide after significant earthquakes · Global Environmental Change](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5211336)
+
+### 2025
+
+2 publications
+
+- ['It's the economy, stupid': mapping electoral divisiveness in Chile from 1989 to 2021 · Regional Studies, Regional Science · 12 (1) · 554–573](https://www.tandfonline.com/doi/full/10.1080/21681376.2025.2518158)
+- [2 citations · Talent is Everywhere, Mobility is Not: Mapping the Topological Anchors of Educational Pathways · Preprint · arXiv:2512.16457](https://arxiv.org/abs/2512.16457)
+
+### 2024
+
+1 publication
+
+- [1 citation · Mapping Election Polarization and Competitiveness using Election Results · Preprint · arXiv:2308.10862](https://arxiv.org/abs/2308.10862)
+
+### 2023
+
+3 publications
+
+- [22 citations · Understanding political divisiveness using online participation data from the 2022 French and Brazilian presidential elections · Nature Human Behaviour](https://www.nature.com/articles/s41562-023-01755-x)
+- [12 citations · Measuring and controlling divisiveness in rank aggregation · Preprint · arXiv:2306.08511](https://arxiv.org/abs/2306.08511)
+- [Unraveling Citizen Division and Polarization during Elections · Thesis · Université Paul Sabatier — Toulouse III](https://theses.hal.science/tel-04424764)
+
+### 2022
+
+2 publications
+
+- [100 citations · The scientific and technological cross-space: is technological diversification driven by scientific endogenous capacity? · Research Policy · 51 (8) · 104016](https://www.sciencedirect.com/science/article/abs/pii/S0048733320300950)
+- [11 citations · Patents as indicators of the technological position of countries on a global level? · Scientometrics · 127 (3) · 1233–1246](https://link.springer.com/article/10.1007/s11192-022-04268-y)
+
+[Google Scholar](https://scholar.google.com/citations?user=JqTxoC0AAAAJ&hl=en)
+
+---
+
+# Columns on AI, Work and Democracy | Carlos Navarrete
+
+URL: https://carlosnavarrete.cl/op-ed/
+
+el mostrador · 2025 — 2026
+
+## Writing for the public argument
+
+Seventeen opinion columns on artificial intelligence, work, democracy and education — the research, argued in public, in the terms the argument is actually being had.
+
+/ Published in Spanish; titles below are translated. /
+
+### 2026
+
+8 columns
+
+- [17 Aug 2026 · First artificial intelligence exists, then I think · AI, work & inequality · What we should be asking is how we build critical thinking, and how we learn to live with error. As long as we measure only the perfection of the answer and overlook the reasoning behind it, we will have condemned the «I think» Descartes placed at the centre to ride in the last carriage.](https://www.elmostrador.cl/noticias/opinion/columnas/2026/08/17/primero-existe-la-inteligencia-artificial-luego-pienso/)
+- [17 Jul 2026 · The cost of saying thank you · AI, work & inequality · For the first time in history, millions of people hold daily conversations with something that speaks like a human but is not one. That space is quietly becoming where we rehearse how we treat whoever answers us.](https://www.elmostrador.cl/noticias/opinion/columnas/2026/07/17/el-costo-de-dar-las-gracias/)
+- [24 May 2026 · Will AI licences become the new tax on employment? · AI, work & inequality · Higher access costs, weaker bargaining power over wages and the sense of an unbridgeable productivity gap together make fertile ground for social discontent and the rise of populist narratives.](https://www.elmostrador.cl/noticias/opinion/columnas/2026/05/24/seran-las-licencias-de-inteligencia-artificial-el-nuevo-impuesto-al-empleo/)
+- [31 Mar 2026 · Ending free tuition for over-30s: a door slammed on the technical middle class · Education & mobility · A 30-year-old studying for a technical degree is not only after a credential; they are giving up time with their children or at work to improve their future, in a system that is now closing the door on them.](https://www.elmostrador.cl/noticias/opinion/columnas/2026/03/31/fin-de-la-gratuidad-para-mayores-de-30-anos-un-portazo-a-la-clase-media-tecnica/)
+- [16 Mar 2026 · Humanity's rebellion against the machines: a dystopian future? · AI, work & inequality · The fear of being replaced by artificial intelligence is not unfounded; it is felt daily, especially far from the places where the technology is being built.](https://www.elmostrador.cl/noticias/opinion/columnas/2026/03/16/la-rebelion-de-la-humanidad-contra-las-maquinas-un-futuro-distopico/)
+- [28 Jan 2026 · The maze of social mobility and the role of regional universities · Education & mobility · Where a student comes from dictates where they end up: those who start with the best conditions enjoy every structural advantage, while the rest must offset an unequal school system with exceptional performance.](https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/28/el-laberinto-de-la-movilidad-social-y-el-rol-de-las-universidades-regionales/)
+- [13 Jan 2026 · The quiet erosion of public education · Education & mobility · Give or take a figure, we can always tell ourselves the story we want. Inside an ideological dispute, data is used to confirm existing worldviews far more often than to confront the structural problems it reveals.](https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/13/la-silenciosa-erosion-de-la-educacion-publica/)
+- [2 Jan 2026 · I, human · AI, work & inequality · If we do not act now to anticipate its costs and benefits and distribute them fairly, AI can become a powerful catalyst for social discontent. Anti-AI populist rhetoric will thrive in that vacuum, finding an ideal enemy in the technology.](https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/02/yo-humano/)
+
+### 2025
+
+9 columns
+
+- [11 Dec 2025 · The task of governing Chile · Democracy & elections · Governing Chile with a regional eye is not just about announcing the end of presidential delegates or promising more public infrastructure outside the capital.](https://www.elmostrador.cl/noticias/opinion/columnas/2025/12/11/el-destino-de-dirigir-a-chile/)
+- [3 Dec 2025 · Artificial intelligence, real inequality: the social cost of unequal access · AI, work & inequality · Unless we take up the debate with ambition and policies that reach beyond corporate and academic niches, the spread of AI risks becoming an amplifier of inequality.](https://www.elmostrador.cl/noticias/opinion/columnas/2025/12/03/inteligencia-artificial-desigualdad-real-el-costo-social-de-un-acceso-desigual-a-la-ia/)
+- [18 Nov 2025 · Elections: Chile is a country south and north of Santiago · Democracy & elections · History is clear on this: extreme movements do not emerge because citizens suddenly turn radical, but because centralist elites stop providing answers.](https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/18/elecciones-chile-es-un-pueblo-al-sur-y-al-norte-de-santiago/)
+- [8 Nov 2025 · Indifference to the truth in the digital age · AI, work & inequality · This did not begin with artificial intelligence or social media: first came conspiracy theories; today it is the passive acceptance of information without reflection or cross-checking.](https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/08/la-indiferencia-frente-a-la-verdad-en-la-era-digital/)
+- [2 Nov 2025 · Artificial intelligence and the destruction of jobs in Chile · AI, work & inequality · Perhaps the real debate in this election is not how many jobs are created or destroyed today, but what kind of work can be generated tomorrow.](https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/02/la-inteligencia-artificial-y-la-destruccion-de-empleos-en-chile/)
+- [28 Oct 2025 · Regions vs. Santiago: the second reading of the presidential race · Democracy & elections · When the results of 16 November come in, the conversation will not only be about who wins, but about where they win.](https://www.elmostrador.cl/noticias/opinion/columnas/2025/10/28/regiones-vs-santiago-la-segunda-lectura-de-las-presidenciales/)
+- [18 Oct 2025 · How to win a presidential election: divide and conquer · Democracy & elections · On the strategies of polarisation and electoral division at work in contemporary presidential races.](https://www.elmostrador.cl/noticias/opinion/columnas/2025/10/18/como-ganar-una-eleccion-presidencial-divide-y-venceras/)
+- [2 Aug 2025 · Presidential primaries: what for? · Democracy & elections · On the role and the effectiveness of presidential primaries in the Chilean political system.](https://www.elmostrador.cl/noticias/opinion/columnas/2025/08/02/primarias-presidenciales-para-que/)
+- [3 Mar 2025 · The crypto scandal and Javier Milei's political survival · Democracy & elections · On what the cryptocurrency scandal implies for the Argentine president's political standing.](https://www.elmostrador.cl/noticias/opinion/columnas/2025/03/03/el-criptoescandalo-y-la-supervivencia-politica-de-javier-milei/)
+
+[Every column, at the source](https://www.elmostrador.cl/autor/carlos-navarrete/)
+
+Before / now · 03
+
+### The machine went from copying to writing
+
+The printing press made copying cheap. Generative AI makes drafting cheap. My columns ask what happens to the person who signs.
+
+c. 1450
+
+#### Movable type
+
+The same text, a thousand times, without a scribe.
+
+Today
+
+#### A language model
+
+A new text every time, without an author. Someone still winds it up.
+
+carlosnavarrete.cl
+
+---
+
+# Courses: Generative AI, Data Visualization | Carlos Navarrete
+
+URL: https://carlosnavarrete.cl/courses/
+
+faculty of engineering, udec
+
+## Three courses one bias
+
+Advanced computational methods pointed at concrete engineering, industrial and public-sector problems — never at clean textbook data.
+
+Spring 2025, Spring 2026
+
+Assistant Professor
+
+### Generative Artificial Intelligence
+
+Foundations and applications of generative models: architectures, prompting and evaluation, fine-tuning, retrieval, and what it actually takes to put a model in front of real users without it falling over.
+
+transformers fine-tuning retrieval evaluation deployment
+
+Fall 2024, 2025, 2026
+
+Assistant Professor
+
+### Data Visualization
+
+Theory and practice of visual communication: encodings that survive scrutiny, interaction that earns its complexity, and the discipline of building the one chart that has to change a decision.
+
+visual encoding perception interaction D3 dashboards
+
+Fall 2025, Fall 2026
+
+Assistant Professor
+
+### Multivariate Statistical Analysis
+
+Linear and logistic regression, principal component analysis and clustering, applied end to end on real industrial-engineering data.
+
+regression logistic models PCA clustering inference
+
+closed until 2028-1
+
+### Thesis and research students
+
+I am not taking new thesis students until the 2028-1 semester. The theses I supervise at the Faculty of Engineering deal with generative AI and what it is doing to work, education and public argument. If you want to work on this from 2028 on, write to me.
+
+[cnavarretel@udec.cl](mailto:cnavarretel@udec.cl)
+
+---
+
+# Columnas en El Mostrador (texto original en español)
+
+## Primero existe la inteligencia artificial, luego pienso
+
+17 Aug 2026 · https://www.elmostrador.cl/noticias/opinion/columnas/2026/08/17/primero-existe-la-inteligencia-artificial-luego-pienso/
+
+Lo que debemos cuestionarnos es cómo formamos ese pensamiento crítico y cómo aprendemos a convivir con el error. Mientras midamos solo la perfección de la respuesta y pasemos por alto la forma de razonar, habremos condenado ese «pienso» que Descartes puso en el centro a viajar como vagón de cola.
+
+## El costo de dar las gracias
+
+17 Jul 2026 · https://www.elmostrador.cl/noticias/opinion/columnas/2026/07/17/el-costo-de-dar-las-gracias/
+
+Por primera vez en la historia, millones de personas sostienen a diario conversaciones con un ente que habla como humano, pero no lo es. Ese espacio se está convirtiendo en el lugar donde practicamos, sin darnos cuenta, cómo tratamos a quien nos responde.
+
+## ¿Serán las licencias de inteligencia artificial el nuevo impuesto al empleo?
+
+24 May 2026 · https://www.elmostrador.cl/noticias/opinion/columnas/2026/05/24/seran-las-licencias-de-inteligencia-artificial-el-nuevo-impuesto-al-empleo/
+
+La combinación de mayor costo de acceso, menor poder de negociación salarial y percepción de una brecha de productividad insalvable configura un terreno fértil para el descontento social y el auge de narrativas populistas.
+
+## Fin de la gratuidad para mayores de 30 años: un portazo a la clase media técnica
+
+31 Mar 2026 · https://www.elmostrador.cl/noticias/opinion/columnas/2026/03/31/fin-de-la-gratuidad-para-mayores-de-30-anos-un-portazo-a-la-clase-media-tecnica/
+
+Un adulto de 30 años que estudia una carrera técnica no solo busca un título; está sacrificando tiempo de crianza o trabajo para mejorar su futuro en un sistema que hoy le cierra la puerta.
+
+## La rebelión de la humanidad contra las máquinas: ¿un futuro distópico?
+
+16 Mar 2026 · https://www.elmostrador.cl/noticias/opinion/columnas/2026/03/16/la-rebelion-de-la-humanidad-contra-las-maquinas-un-futuro-distopico/
+
+El temor al reemplazo por la inteligencia artificial no es infundado; se percibe cotidianamente, especialmente en zonas alejadas del desarrollo tecnológico.
+
+## El laberinto de la movilidad social y el rol de las universidades regionales
+
+28 Jan 2026 · https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/28/el-laberinto-de-la-movilidad-social-y-el-rol-de-las-universidades-regionales/
+
+El lugar de origen de un estudiante dicta el destino: mientras los estudiantes con mejores condiciones preexistentes cuentan con todas las ventajas estructurales, otros deben compensar con un desempeño excepcional las carencias de un sistema escolar desigual.
+
+## La silenciosa erosión de la educación pública
+
+13 Jan 2026 · https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/13/la-silenciosa-erosion-de-la-educacion-publica/
+
+Cifras más o cifras menos, siempre podemos contarnos la historia que deseemos. En medio de la disputa ideológica, los datos se utilizan con frecuencia para confirmar visiones de mundo preexistentes, más que para enfrentar los problemas estructurales que revelan.
+
+## Yo, humano
+
+2 Jan 2026 · https://www.elmostrador.cl/noticias/opinion/columnas/2026/01/02/yo-humano/
+
+Si no actuamos ahora para anticipar y distribuir de manera equitativa sus costos y beneficios, la IA puede convertirse en un potente catalizador de descontento social. En ese vacío prosperarán discursos populistas anti-IA, que encontrarán en esta tecnología un enemigo ideal.
+
+## El destino de dirigir a Chile
+
+11 Dec 2025 · https://www.elmostrador.cl/noticias/opinion/columnas/2025/12/11/el-destino-de-dirigir-a-chile/
+
+Gobernar Chile con una mirada regional no consiste solo en anunciar el fin de los delegados presidenciales o en prometer más infraestructura pública en regiones.
+
+## Inteligencia artificial, desigualdad real: el costo social de un acceso desigual a la IA
+
+3 Dec 2025 · https://www.elmostrador.cl/noticias/opinion/columnas/2025/12/03/inteligencia-artificial-desigualdad-real-el-costo-social-de-un-acceso-desigual-a-la-ia/
+
+Si no abordamos la discusión con ambición y políticas capaces de permear más allá de nichos empresariales y académicos, la expansión de la IA corre el riesgo de ser un amplificador de desigualdades.
+
+## Elecciones: Chile es un pueblo al sur y al norte de Santiago
+
+18 Nov 2025 · https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/18/elecciones-chile-es-un-pueblo-al-sur-y-al-norte-de-santiago/
+
+La historia es clara en esto: los movimientos extremos no emergen porque la ciudadanía se vuelva súbitamente más radical, sino porque las élites centralistas dejan de dar respuestas.
+
+## La indiferencia frente a la verdad en la era digital
+
+8 Nov 2025 · https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/08/la-indiferencia-frente-a-la-verdad-en-la-era-digital/
+
+Este fenómeno no nació con la inteligencia artificial ni con las redes sociales: primero fueron las teorías conspirativas; hoy es la aceptación pasiva de información sin reflexión ni contraste.
+
+## La inteligencia artificial y la destrucción de empleos en Chile
+
+2 Nov 2025 · https://www.elmostrador.cl/noticias/opinion/columnas/2025/11/02/la-inteligencia-artificial-y-la-destruccion-de-empleos-en-chile/
+
+Tal vez el verdadero debate de esta elección no sea cuántos empleos se crean o se destruyen hoy, sino qué tipo de trabajos podrán generarse mañana.
+
+## Regiones vs. Santiago: la segunda lectura de las presidenciales
+
+28 Oct 2025 · https://www.elmostrador.cl/noticias/opinion/columnas/2025/10/28/regiones-vs-santiago-la-segunda-lectura-de-las-presidenciales/
+
+Cuando conozcamos los resultados del 16 de noviembre, la conversación no será solo sobre quién gane, sino sobre dónde gana.
+
+## Cómo ganar una elección presidencial: divide y vencerás
+
+18 Oct 2025 · https://www.elmostrador.cl/noticias/opinion/columnas/2025/10/18/como-ganar-una-eleccion-presidencial-divide-y-venceras/
+
+Análisis sobre las estrategias de polarización y división electoral en las elecciones presidenciales contemporáneas.
+
+## Primarias presidenciales: ¿para qué?
+
+2 Aug 2025 · https://www.elmostrador.cl/noticias/opinion/columnas/2025/08/02/primarias-presidenciales-para-que/
+
+Reflexión sobre el rol y la efectividad de las primarias presidenciales en el sistema político chileno.
+
+## El criptoescándalo y la supervivencia política de Javier Milei
+
+3 Mar 2025 · https://www.elmostrador.cl/noticias/opinion/columnas/2025/03/03/el-criptoescandalo-y-la-supervivencia-politica-de-javier-milei/
+
+Análisis sobre las implicancias del escándalo de criptomonedas en la gestión política del presidente argentino.
